@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Games" AdBlock List (Top-N Version)
-! Version: 1796103310
+! Version: 1796189519
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/games
 !
 ! WhiteList Domains:
@@ -19,9 +19,9 @@
 ! BlackList Top-N Domains (Reduced, original is more then 100K rules):
 ||789bet.ac^
 ||adamcadre.ac^
-||onlinecasino.ac^
 ||stake.ac^
 ||bigticket.ae^
+||binaryoption.ae^
 ||qr.ae^
 ||truewin.ae^
 ||ivao.aero^
@@ -90,7 +90,6 @@
 ||spielraum.co.at^
 ||cosmolot.at^
 ||filmcasino.at^
-||gamers.at^
 ||gamesonly.at^
 ||gameware.at^
 ||janko.at^
@@ -134,6 +133,7 @@
 ||mybet.com.au^
 ||neds.com.au^
 ||nintendo.com.au^
+||playersvoice.com.au^
 ||pointsbet.com.au^
 ||racenet.com.au^
 ||racingandsports.com.au^
@@ -233,7 +233,6 @@
 ||quizz.biz^
 ||retrogames.biz^
 ||foxglove.tonsite.biz^
-||weatherfactory.biz^
 ||yougame.biz^
 ||1xbet.bj^
 ||betpawa.bj^
@@ -821,6 +820,7 @@
 ||jeux.sympatico.msn.ca^
 ||nero.nb.ca^
 ||netellercasinos.ca^
+||niagara2022games.ca^
 ||nikecanadashoesshop.ca^
 ||nostalgiacasino.ca^
 ||olg.ca^
@@ -907,7 +907,6 @@
 ||drink-shop.ch^
 ||games.ch^
 ||grandcasinobaden.ch^
-||grandcasinoluzern.ch^
 ||jackpots.ch^
 ||legalcasinoschweiz.ch^
 ||loro.ch^
@@ -934,7 +933,6 @@
 ||jugarbet.cl^
 ||loteria.cl^
 ||micasino-vivo.cl^
-||nano-casino-login.cl^
 ||oro-bets.cl^
 ||orobets.cl^
 ||polla.cl^
@@ -954,7 +952,6 @@
 ||betpawa.cm^
 ||9game.cn^
 ||blizzard.cn^
-||blizzardgames.cn^
 ||blzstatic.cn^
 ||battlenet.com.cn^
 ||gamelook.com.cn^
@@ -972,7 +969,6 @@
 ||nga.cn^
 ||nintendoswitch.cn^
 ||nvidia.cn^
-||nvsgames.cn^
 ||sanguosha.cn^
 ||yinghua.sh.cn^
 ||yinghuayingshiwz.sh.cn^
@@ -1006,7 +1002,6 @@
 ||comparebrokers.co^
 ||betway.datafree.co^
 ||deepwoken.co^
-||dwnlds.co^
 ||maxwin138.easy.co^
 ||slot16.easy.co^
 ||fantasyroleplay.co^
@@ -1125,7 +1120,6 @@
 ||1up.com^
 ||1win.com^
 ||1win-bet.com^
-||1win-casino-kr.com^
 ||1x001.com^
 ||1xbet.com^
 ||1xbet-apk-eg.com^
@@ -1176,7 +1170,6 @@
 ||226phwin.com^
 ||2288bet.com^
 ||22bet.com^
-||22bet21.com^
 ||22bet4me.com^
 ||22betpartners.com^
 ||247blackjack.com^
@@ -1506,6 +1499,7 @@
 ||aligames.com^
 ||allakhazam.com^
 ||allbritishcasino.com^
+||allcorrectgames.com^
 ||allfreechips.com^
 ||allgame.com^
 ||allgamesbeta.com^
@@ -1521,7 +1515,6 @@
 ||alphavilleherald.com^
 ||altagram.com^
 ||altenar.com^
-||alteraeon.com^
 ||alumilite.com^
 ||amanotes.com^
 ||amarriner.com^
@@ -1568,6 +1561,7 @@
 ||games.aol.com^
 ||juegos.aol.com^
 ||aonprd.com^
+||apexwebgaming.com^
 ||apkaward.com^
 ||apps.apple.com^
 ||applovin.com^
@@ -1661,8 +1655,10 @@
 ||automaton-media.com^
 ||avalanchesoftware.com^
 ||avalanchestudios.com^
+||avantgame.com^
 ||avenuedesjeux.com^
 ||droid.cloud.avg.com^
+||aviator-games.com^
 ||avsim.com^
 ||ezbinder.awardspace.com^
 ||nosferatuplayersguide.awardspace.com^
@@ -1758,6 +1754,7 @@
 ||betmines.com^
 ||betnacional.com^
 ||betninja.com^
+||betoffice769.com^
 ||betpack.com^
 ||betrivers.com^
 ||betsafe.com^
@@ -2072,7 +2069,6 @@
 ||casinoallianz.com^
 ||casinoalpha.com^
 ||casinoanalyser.com^
-||casinoarizona.com^
 ||casinobeats.com^
 ||casinobee.com^
 ||casinobernie.com^
@@ -2124,7 +2120,6 @@
 ||casinoscratchmania.com^
 ||casinoshunter.com^
 ||casinositeguide.com^
-||casinositekim.com^
 ||casinositenet.com^
 ||casinositetop.com^
 ||casinositewiki.com^
@@ -2137,7 +2132,6 @@
 ||casinotest.com^
 ||casinotop.com^
 ||casinotopsonline.com^
-||casinotreasure.com^
 ||casinotropez.com^
 ||casinous.com^
 ||casinowed.com^
@@ -2199,6 +2193,7 @@
 ||chesshotel.com^
 ||chesshouse.com^
 ||chesskid.com^
+||chesskids.com^
 ||chessking.com^
 ||chessly.com^
 ||chessmanager.com^
@@ -2225,7 +2220,9 @@
 ||chunkbase.com^
 ||cigames.com^
 ||cignition.com^
+||cincyplay.com^
 ||cineplayers.com^
+||cipherprime.com^
 ||cipsoft.com^
 ||circuscircus.com^
 ||citiesskylines.com^
@@ -2278,7 +2275,6 @@
 ||minecraftgps.codeplex.com^
 ||codetwink.com^
 ||codingame.com^
-||codycrosssolutions.com^
 ||coffeestainstudios.com^
 ||coinpoker.com^
 ||cokitos.com^
@@ -2299,6 +2295,7 @@
 ||commandandconquer.com^
 ||commanderspellbook.com^
 ||communityplaythings.com^
+||companyofheroesgame.com^
 ||compfused.com^
 ||compileheart.com^
 ||compulsiongames.com^
@@ -2331,6 +2328,7 @@
 ||cosplay.com^
 ||cosplayercam.com^
 ||cosplayfu.com^
+||cosplaylab.com^
 ||cosplayshopper.com^
 ||coupangplay.com^
 ||coushattacasinoresort.com^
@@ -2509,6 +2507,7 @@
 ||direwolfdigital.com^
 ||dirtgame.com^
 ||puzzlemaker.school.discovery.com^
+||disintegrationgame.com^
 ||games.disney.com^
 ||disneylatino.com^
 ||disneylorcana.com^
@@ -2659,7 +2658,6 @@
 ||elitedangerous.com^
 ||elitepvpers.com^
 ||ellisislandcasino.com^
-||elmedia-video-player.com^
 ||elroyalecasinobonuses.com^
 ||elvenar.com^
 ||embark-studios.com^
@@ -3026,7 +3024,6 @@
 ||usscourageous.freeservers.com^
 ||xtranslations.freeservers.com^
 ||geheee.freespaces.com^
-||freetogame.com^
 ||highworth.freeuk.com^
 ||freeverse.com^
 ||freewebarcade.com^
@@ -3112,7 +3109,6 @@
 ||game-guru.com^
 ||game-insight.com^
 ||game-learn.com^
-||game-lucky-jet.com^
 ||game-maps.com^
 ||game-monitor.com^
 ||game-news24.com^
@@ -3123,8 +3119,6 @@
 ||game-solver.com^
 ||game-tournaments.com^
 ||game-warden.com^
-||game1313.com^
-||game1games.com^
 ||game3rb.com^
 ||gameabc.com^
 ||gameaccessibilityguidelines.com^
@@ -3213,9 +3207,11 @@
 ||gamems.com^
 ||gamenerdz.com^
 ||gamenguide.com^
+||gameofbet507.com^
 ||gameofthronesstudiotour.com^
 ||gameogre.com^
 ||gameolic.com^
+||gameological.com^
 ||gameontabletop.com^
 ||gamepass.com^
 ||gamepc.com^
@@ -3244,7 +3240,6 @@
 ||gameready.com^
 ||gamerefinery.com^
 ||gamereleasetoday.com^
-||gamerenders.com^
 ||gameres.com^
 ||gamerescape.com^
 ||gamerevolution.com^
@@ -3314,7 +3309,6 @@
 ||gamesnacks.com^
 ||gamesnostalgia.com^
 ||gamesofa.com^
-||gamesofgondor.com^
 ||gamespace.com^
 ||gamespew.com^
 ||gamesplanet.com^
@@ -3385,7 +3379,6 @@
 ||gamingtarget.com^
 ||gamingtoday.com^
 ||gamingtrend.com^
-||gamious.com^
 ||garagegames.com^
 ||garena.com^
 ||garticphone.com^
@@ -3442,7 +3435,6 @@
 ||gmbinder.com^
 ||gmlinteractive.com^
 ||gmpays.com^
-||forum.gmstemple.com^
 ||gmtgames.com^
 ||arcade.espn.go.com^
 ||games.espn.go.com^
@@ -3471,6 +3463,7 @@
 ||gomplayer.com^
 ||gonintendo.com^
 ||goobix.com^
+||gooddealgames.com^
 ||goodgamestudios.com^
 ||goodman-games.com^
 ||goodmorningamerica.com^
@@ -3539,6 +3532,7 @@
 ||gunfiregames.com^
 ||gunghoonline.com^
 ||gunzillagames.com^
+||gunzonline.com^
 ||gurugamer.com^
 ||gyazo.com^
 ||haba-play.com^
@@ -3715,7 +3709,6 @@
 ||icecasino.com^
 ||icecasino-cz.com^
 ||icecasino-lv.com^
-||icecasino-sweden.com^
 ||icecasinoromania.com^
 ||icegame.com^
 ||icolorlines.com^
@@ -3762,6 +3755,7 @@
 ||indiecade.com^
 ||indiedb.com^
 ||indiegala.com^
+||indiegamebundles.com^
 ||indiegamemag.com^
 ||indiegames.com^
 ||indiegamesplus.com^
@@ -3879,7 +3873,6 @@
 ||jawaker.com^
 ||jayisgames.com^
 ||jeet-citycasino.com^
-||jennycasino.com^
 ||jetcasino-kz.com^
 ||jetgamesdev.com^
 ||jetpunk.com^
@@ -4056,6 +4049,7 @@
 ||lapalabradeldia.com^
 ||laplayaresort.com^
 ||larian.com^
+||larp.com^
 ||lasergame-evolution.com^
 ||lasershot.com^
 ||lastepochtools.com^
@@ -4091,6 +4085,7 @@
 ||lets-fish.com^
 ||letsbegamechangers.com^
 ||letsplayuno.com^
+||letsplayvideogames.com^
 ||level5-id.com^
 ||lexaloffle.com^
 ||lg-informationdisplay.com^
@@ -4190,10 +4185,8 @@
 ||luxor.com^
 ||luxury4play.com^
 ||lvbet.com^
-||lvlstudio.com^
 ||gamesville.lycos.com^
 ||lyllocasino.com^
-||lymanorchards.com^
 ||lyricsplayground.com^
 ||lythia.com^
 ||ma-bimbo.com^
@@ -4207,6 +4200,7 @@
 ||madfingergames.com^
 ||madheadgames.com^
 ||madjacksports.com^
+||madmaxgame.com^
 ||jeux.madmoizelle.com^
 ||madmuscles.com^
 ||madottergames.com^
@@ -4270,6 +4264,7 @@
 ||masterduelmeta.com^
 ||mastersofgames.com^
 ||matchbook.com^
+||matchbox.com^
 ||math-play.com^
 ||mathgames.com^
 ||mathgametime.com^
@@ -4502,6 +4497,7 @@
 ||musicplayer.com^
 ||musicplayon.com^
 ||muzzylane.com^
+||mxgpvideogame.com^
 ||myarkansaslottery.com^
 ||mybet.com^
 ||mybrute.com^
@@ -4764,7 +4760,6 @@
 ||onlinegambling.com^
 ||onlineslots.com^
 ||onlineunitedstatescasinos.com^
-||onlinezgames.com^
 ||onrpg.com^
 ||onstove.com^
 ||openreplay.com^
@@ -4826,10 +4821,8 @@
 ||palms.com^
 ||palringo.com^
 ||palworldgame.com^
-||panachedigitalgames.com^
 ||panic.com^
 ||papayaplay.com^
-||papayaplayaproject.com^
 ||papegames.com^
 ||paradoxplaza.com^
 ||paradoxwikis.com^
@@ -4894,7 +4887,7 @@
 ||i1237.photobucket.com^
 ||photonengine.com^
 ||piatnik.com^
-||pictogame.com^
+||piggyback.com^
 ||pikointeractive.com^
 ||pikpok.com^
 ||pin-up-bet-casino.com^
@@ -4979,13 +4972,11 @@
 ||playblackdesert.com^
 ||playbloodstained.com^
 ||playbook.com^
-||playbookux.com^
 ||playbrains.com^
 ||playbuzz.com^
 ||playcaliber.com^
 ||playcanvas.com^
 ||playcasino.com^
-||playchess.com^
 ||playclub-de.com^
 ||playclub-fr.com^
 ||playcodemonkey.com^
@@ -5050,7 +5041,6 @@
 ||playitagainsports.com^
 ||playitusa.com^
 ||playkakaogames.com^
-||playkidsgames.com^
 ||en.playkot.com^
 ||playlist.com^
 ||playlistmag.com^
@@ -5078,7 +5068,6 @@
 ||playnightingale.com^
 ||playnj.com^
 ||playnow.com^
-||playny.com^
 ||playoffinformatica.com^
 ||playoffstatus.com^
 ||playojo.com^
@@ -5185,7 +5174,6 @@
 ||pokellector.com^
 ||pokemon.com^
 ||pokemon-card.com^
-||pokemon-france.com^
 ||pokemon-gl.com^
 ||pokemon-sunmoon.com^
 ||pokemoncenter.com^
@@ -5206,7 +5194,6 @@
 ||pokernews.com^
 ||pokernewsdaily.com^
 ||pokerology.com^
-||pokerroom.com^
 ||pokerscout.com^
 ||pokerstars.com^
 ||pokerstarscasino.com^
@@ -5235,7 +5222,6 @@
 ||poptropica.com^
 ||poromagia.com^
 ||portal-pokemon.com^
-||portalxd.com^
 ||powerball.com^
 ||powerhoof.com^
 ||powerpets.com^
@@ -5349,7 +5335,6 @@
 ||pushsquare.com^
 ||puzzle-nonograms.com^
 ||puzzlebaron.com^
-||puzzledepot.com^
 ||puzzlefactory.com^
 ||puzzlegame.com^
 ||puzzlegamemaster.com^
@@ -5374,7 +5359,6 @@
 ||quasarzone.com^
 ||qublixaws.com^
 ||qubyteinteractive.com^
-||quicksilver.com^
 ||quizdaily.com^
 ||quiztreat.com^
 ||quizyourfriends.com^
@@ -5385,6 +5369,7 @@
 ||racingamerica.com^
 ||racingchannel.com^
 ||radgametools.com^
+||radicalplay.com^
 ||raft-game.com^
 ||ragezone.com^
 ||rail-nation.com^
@@ -5505,7 +5490,6 @@
 ||rockstartoronto.com^
 ||rocksteadyltd.com^
 ||roglobal.com^
-||rogueco.com^
 ||roguetemple.com^
 ||rokaplay.com^
 ||rokucasino-tr.com^
@@ -5522,7 +5506,6 @@
 ||romsfast.com^
 ||romsfun.com^
 ||roobet.com^
-||room8studio.com^
 ||roomrecess.com^
 ||roosterteeth.com^
 ||rovio.com^
@@ -5614,7 +5597,6 @@
 ||scottgames.com^
 ||scpcbgame.com^
 ||scrabble-solver.com^
-||scrabble-word-finder.com^
 ||scrabblecheat.com^
 ||screenplay.com^
 ||android17.scriptmania.com^
@@ -5647,11 +5629,11 @@
 ||seventhsanctum.com^
 ||sfbgames.com^
 ||sgamer.com^
-||sgjogo.com^
 ||sgn.com^
 ||sgplayfun.com^
 ||shacknews.com^
 ||shamusyoung.com^
+||shankgame.com^
 ||sharecare.com^
 ||shareitgames.com^
 ||sharemods.com^
@@ -5724,7 +5706,6 @@
 ||skymap.com^
 ||servicejeux.skyrock.com^
 ||skyvegas.com^
-||skywindgroup.com^
 ||slashkey.com^
 ||slbloodlines.com^
 ||sledgehammergames.com^
@@ -5879,7 +5860,6 @@
 ||starbreeze.com^
 ||starburst-slotgame.com^
 ||starcitygames.com^
-||starcolt.com^
 ||starcraft2.com^
 ||stardewvalleywiki.com^
 ||stardock.com^
@@ -6014,6 +5994,7 @@
 ||tcgplayerpro.com^
 ||teagames.com^
 ||team-aaa.com^
+||team-reptile.com^
 ||team17.com^
 ||teamninja-studio.com^
 ||teamxbox.com^
@@ -6130,6 +6111,7 @@
 ||thewholeworldisaplayground.com^
 ||thewikigame.com^
 ||thewordfinder.com^
+||thiefgame.com^
 ||thimbleweedpark.com^
 ||thinks.com^
 ||thirdhosting.com^
@@ -6170,6 +6152,7 @@
 ||tomedes.com^
 ||tomorrowcorporation.com^
 ||tomplay.com^
+||tonicgames.com^
 ||tonyhawkthegame.com^
 ||top-canadiancasinos.com^
 ||top-casino-bonus-codes.com^
@@ -6203,6 +6186,7 @@
 ||tourneytime.com^
 ||tournifyapp.com^
 ||toutgagner.com^
+||towerfall-game.com^
 ||toysforbob.com^
 ||toytheater.com^
 ||tr-pin-up-casino.com^
@@ -6756,6 +6740,7 @@
 ||ukgameshows.com^
 ||ultimarc.com^
 ||ultimatesuccesspuzzle.com^
+||ultrabet853.com^
 ||ultraboardgames.com^
 ||ultrajeux.com^
 ||unchartedplay.com^
@@ -6848,6 +6833,7 @@
 ||videogamesblogger.com^
 ||videogameschronicle.com^
 ||videogameslive.com^
+||videogaming247.com^
 ||videopoker.com^
 ||videoslots.com^
 ||vidsplay.com^
@@ -6901,7 +6887,6 @@
 ||warframe.com^
 ||wargame-rd.com^
 ||wargamer.com^
-||wargamesfoundry.com^
 ||wargamevault.com^
 ||wargaming.com^
 ||warhammer.com^
@@ -7185,7 +7170,6 @@
 ||virtuanes.s1.xrea.com^
 ||gri.s60.xrea.com^
 ||xseedgames.com^
-||xtcabandonware.com^
 ||togel2.xtgem.com^
 ||xumo.com^
 ||xwordinfo.com^
@@ -7853,7 +7837,6 @@
 ||onlinespiele.hamburg.de^
 ||hans-im-glueck.de^
 ||spiele.heise.de^
-||hundeschule-spitzenwissen.de^
 ||ingame.de^
 ||innogames.de^
 ||interwetten.de^
@@ -8109,7 +8092,6 @@
 ||888sport.es^
 ||apuestas-deportivas.es^
 ||bet365.es^
-||bet777.es^
 ||betfair.es^
 ||betfair-casino.es^
 ||betsson.es^
@@ -8177,7 +8159,6 @@
 ||betanything.eu^
 ||betnow.eu^
 ||blackjackballroom.eu^
-||blueorangegames.eu^
 ||bodog.eu^
 ||bookmaker.eu^
 ||casinoextreme.eu^
@@ -8218,7 +8199,6 @@
 ||smartgames.eu^
 ||stake.eu^
 ||sunpalacecasino.eu^
-||topbet.eu^
 ||unibet.eu^
 ||uptownaces.eu^
 ||games-cdn-3.v1t.eu^
@@ -8741,6 +8721,7 @@
 ||games.gr^
 ||gameworld.gr^
 ||glorion.gr^
+||golisimo.gr^
 ||indianembassy.gr^
 ||keelpno.gr^
 ||leon-bet-casino.gr^
@@ -8755,7 +8736,6 @@
 ||superbet.gr^
 ||vega-sino.gr^
 ||vistabet.gr^
-||vulkan-vegas-casino.gr^
 ||westace.gr^
 ||winmasters.gr^
 ||segurosgyt.com.gt^
@@ -8821,6 +8801,7 @@
 ||poker88.web.id^
 ||1xbet.ie^
 ||lottery.ie^
+||netbet.ie^
 ||novibet.ie^
 ||paddypower.ie^
 ||romerogames.ie^
@@ -8828,7 +8809,6 @@
 ||games.nana10.co.il^
 ||note.co.il^
 ||pais.co.il^
-||vgames.co.il^
 ||mitgaisim.idf.il^
 ||elgoog.im^
 ||miamiclubcasino.im^
@@ -8920,6 +8900,7 @@
 ||nr77kuq31ct4g7di.beta.147.224.137.194.backname.io^
 ||backroomsgame.io^
 ||basketballstars-game.io^
+||bedtime.io^
 ||bet-match.io^
 ||betfury.io^
 ||betpandacasino.io^
@@ -9012,6 +8993,7 @@
 ||hexanaut.io^
 ||improbable.io^
 ||itch.io^
+||jacksmithgame.io^
 ||jigsawpuzzles.io^
 ||kanka.io^
 ||kirka.io^
@@ -9085,6 +9067,7 @@
 ||taptap.io^
 ||territorial.io^
 ||tetr.io^
+||thegamepoint.io^
 ||thunderpick.io^
 ||thunderstore.io^
 ||tunnelrushgame.io^
@@ -9441,7 +9424,6 @@
 ||playnite.link^
 ||sng.link^
 ||arca.live^
-||booyah.live^
 ||mpl.live^
 ||trovo.live^
 ||dlb.lk^
@@ -9488,7 +9470,6 @@
 ||plati.market^
 ||warframe.market^
 ||bdbet24.blogspot.md^
-||play.md^
 ||c2n.me^
 ||casinositeleri.me^
 ||direct.me^
@@ -9532,7 +9513,6 @@
 ||bingoplusph.onelink.me^
 ||playadopt.me^
 ||player.me^
-||playonly.me^
 ||playphrase.me^
 ||readyplayer.me^
 ||9betmarket.stck.me^
@@ -9635,7 +9615,6 @@
 ||fortnite-vod.akamaized.net^
 ||steampipe.akamaized.net^
 ||albion-casino.net^
-||alfasystem.net^
 ||ali213.net^
 ||amanita-design.net^
 ||aphrodite-casino-se.net^
@@ -9661,7 +9640,6 @@
 ||battle.net^
 ||lesexilesforum.bbfr.net^
 ||belloflostsouls.net^
-||bestcasinosincanada.net^
 ||bestcasinosites.net^
 ||bestoldgames.net^
 ||bet559.net^
@@ -9689,8 +9667,10 @@
 ||bulbagarden.net^
 ||bungie.net^
 ||cantr.net^
+||casino-online-australia.net^
 ||casino-utan-svensk-licens.net^
 ||casinoreviews.net^
+||casinosenligne.net^
 ||casinospesialisten.net^
 ||casinotop10.net^
 ||casinovergelijker.net^
@@ -9731,7 +9711,6 @@
 ||deepnight.net^
 ||demonware.net^
 ||dengine.net^
-||descentbb.net^
 ||diabloii.net^
 ||diablowiki.net^
 ||digiex.net^
@@ -9943,6 +9922,7 @@
 ||games.on.net^
 ||oncasinosite.net^
 ||oneangrygamer.net^
+||onlinecasino-24.net^
 ||onlinecrosswords.net^
 ||onlinejigsawpuzzles.net^
 ||openplay.net^
@@ -10292,6 +10272,7 @@
 ||the-west.net^
 ||thealexandrian.net^
 ||tsunami.thebigwave.net^
+||thechessdrum.net^
 ||thegamecollection.net^
 ||thegamesdb.net^
 ||themushroomkingdom.net^
@@ -10302,6 +10283,7 @@
 ||tk421.net^
 ||top-game.net^
 ||top10-casinosites.net^
+||topgamehaynhat.net^
 ||trexgame.net^
 ||tribalwars.net^
 ||trictrac.net^
@@ -10319,6 +10301,7 @@
 ||vandal.net^
 ||vanillatweaks.net^
 ||vatsim.net^
+||vertigogaming.net^
 ||verygames.net^
 ||videogame-reviews.net^
 ||vimm.net^
@@ -10615,6 +10598,7 @@
 ||gamemaker.nl^
 ||gamemania.nl^
 ||gamepaginas.nl^
+||gamepc.nl^
 ||gamer.nl^
 ||gamersnet.nl^
 ||gokkenensex.gerelateerd.nl^
@@ -10758,7 +10742,6 @@
 ||top10casino.nl^
 ||topcasinoarenaworld.nl^
 ||toto.nl^
-||ufabet365.nl^
 ||unibet.nl^
 ||urbancasinoarena.nl^
 ||urbancasinodirect.nl^
@@ -10804,7 +10787,6 @@
 ||gamer.no^
 ||gamereactor.no^
 ||norsk-tipping.no^
-||radioplay.no^
 ||rikstoto.no^
 ||spinanga.no^
 ||viaplay.no^
@@ -10839,6 +10821,7 @@
 ||iogames.onl^
 ||2kcoretech.online^
 ||casino.online^
+||casinoportugal.online^
 ||minesweeper.online^
 ||nebogame.online^
 ||pasyans.online^
@@ -10884,7 +10867,9 @@
 ||planetside.altervista.org^
 ||stickmangames.altervista.org^
 ||americangaming.org^
+||americanplayers.org^
 ||amxmodx.org^
+||analoggamestudies.org^
 ||angkawaktogel.org^
 ||anjouangaming.org^
 ||apaldo.org^
@@ -10901,11 +10886,13 @@
 ||atm88.org^
 ||audacious-media-player.org^
 ||axisandallies.org^
+||battlemaster.org^
 ||bestuscasinos.org^
 ||betonwin.org^
 ||betting-sites-online.org^
 ||betwaktogel.org^
 ||biggame.org^
+||biggameparks.org^
 ||bgb.bircd.org^
 ||bit-player.org^
 ||bitdegree.org^
@@ -10981,7 +10968,6 @@
 ||european-games.org^
 ||eyeplay.org^
 ||fairplayforkids.org^
-||fantasyboardgames.org^
 ||feedingamerica.org^
 ||ffshrine.org^
 ||flightgear.org^
@@ -11030,6 +11016,7 @@
 ||gamefuse.go2cloud.org^
 ||gobase.org^
 ||godotengine.org^
+||goratings.org^
 ||gpwa.org^
 ||grandprixgames.org^
 ||gratoramacasino.org^
@@ -11069,6 +11056,7 @@
 ||laregledujeu.org^
 ||lasrespuestas.org^
 ||legrog.org^
+||supertux.lethargik.org^
 ||liballeg.org^
 ||libregamewiki.org^
 ||libsdl.org^
@@ -11079,7 +11067,6 @@
 ||longplayer.org^
 ||longshanks.org^
 ||lostsouls.org^
-||maaca.org^
 ||machance-casino.org^
 ||magfest.org^
 ||mamedev.org^
@@ -11095,7 +11082,6 @@
 ||mob.org^
 ||molleindustria.org^
 ||foxgame.mozdev.org^
-||mplayerx.org^
 ||mrbetcasino.org^
 ||mudlet.org^
 ||multimc.org^
@@ -11147,7 +11133,6 @@
 ||playwrightshorizons.org^
 ||pmanager.org^
 ||poker.org^
-||ponggame.org^
 ||ppsspp.org^
 ||projectaon.org^
 ||projectplay.org^
@@ -11298,7 +11283,6 @@
 ||sportsplus.ph^
 ||winzir.ph^
 ||annapurna.pictures^
-||bets.pk^
 ||playtube.pk^
 ||betclic.pl^
 ||betfan.pl^
@@ -11438,7 +11422,6 @@
 ||nk.pl^
 ||s9.bitefight.onet.pl^
 ||grylogiczne.onet.pl^
-||bearo-casino.org.pl^
 ||nines-casino.org.pl^
 ||ninescasino.org.pl^
 ||nitro-casino.org.pl^
@@ -11473,7 +11456,6 @@
 ||totalcasino.pl^
 ||nvcasino.waw.pl^
 ||twindorcasino.waw.pl^
-||wtkplay.pl^
 ||yep-casino2.pl^
 ||elven.za.pl^
 ||megamoc.za.pl^
@@ -15272,7 +15254,6 @@
 ||onlinecasinonodepositbonus.us^
 ||palottery.state.pa.us^
 ||playmobil.us^
-||playrainbet.us^
 ||renai.us^
 ||sharpnecdisplays.us^
 ||shuffle.us^
@@ -15325,7 +15306,6 @@
 ||filterblade.xyz^
 ||girismariobet1.xyz^
 ||joycasino-bezdepozitnyy-bonus.xyz^
-||joycasino-bonus-bez-depozita.xyz^
 ||joycasino-bonus-kod.xyz^
 ||joycasino-bonuskod.xyz^
 ||joycasino-otzyvy-igrokov.xyz^
@@ -15338,6 +15318,7 @@
 ||joycasino-vhod-registraciya.xyz^
 ||joycasino-zerkalo-rabochee.xyz^
 ||joycasino-zerkalo-vhod.xyz^
+||mariobetgiris.xyz^
 ||milikrumah.xyz^
 ||milkywayapp.xyz^
 ||okkpanalo66.xyz^
