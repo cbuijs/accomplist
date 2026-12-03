@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Doh" AdBlock List (Top-N Version)
-! Version: 1796186635
+! Version: 1796273196
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/doh
 !
 ! WhiteList Domains:
@@ -82,7 +82,6 @@
 ||dns-secondary.cloudnx.cloud^
 ||doh.cnetwork.cloud^
 ||adguard.hartley.cloud^
-||adguard.londonwebnerd.cloud^
 ||regiopolis.cloud^
 ||dns.roedel.cloud^
 ||dns.wibenson.cloud^
@@ -99,6 +98,7 @@
 ||dot.360.cn^
 ||dns.baishiyuan.cn^
 ||dns.beardic.cn^
+||adguard.beliefanx.cn^
 ||dns.weixin.qq.com.cn^
 ||dns.tuna.tsinghua.edu.cn^
 ||dns.foximao.cn^
@@ -174,7 +174,6 @@
 ||freedns.controld.com^
 ||dns.cryptomize.com^
 ||dotdns.cryptroute.com^
-||cubedns.com^
 ||dns.dallinbryce.com^
 ||dns.david888.com^
 ||dns.decloudus.com^
@@ -511,7 +510,6 @@
 ||axaxa.fun^
 ||ag.brianlee.fun^
 ||cloudbenders.fun^
-||cynntex.fun^
 ||dns.f4a.fun^
 ||jcdns.fun^
 ||doh.futa.gg^
@@ -694,7 +692,6 @@
 ||per.adfilter.net^
 ||syd.adfilter.net^
 ||ahadns.net^
-||adguard.ajinga.net^
 ||dnses.alekberg.net^
 ||dnsnl.alekberg.net^
 ||dnsse.alekberg.net^
@@ -1160,6 +1157,7 @@
 ||dns.sb^
 ||doh.sb^
 ||dns.butterfly87.sbs^
+||myatris.sbs^
 ||dns.haka.se^
 ||resolver.sunet.se^
 ||dns.9999.sg^
@@ -1185,7 +1183,6 @@
 ||dns.xuming.studio^
 ||crypto.sx^
 ||3jjxxl.tech^
-||dns.cybertonic.tech^
 ||dns.daarrk.tech^
 ||qqmcfw.tech^
 ||dns.startupstack.tech^
@@ -1197,7 +1194,6 @@
 ||dns.chromeina.top^
 ||droyd.top^
 ||blog.kimiblock.top^
-||lesuo.top^
 ||dns.lsho.top^
 ||najiakeji.top^
 ||agh.xinfeng16m.top^
@@ -1259,6 +1255,7 @@
 ||dns.albony.xyz^
 ||dns.andrewnw.xyz^
 ||dns.d94.xyz^
+||do-39574-tr.xyz^
 ||doh.xyz^
 ||agh.dshubham.xyz^
 ||hole.elbschloss.xyz^
