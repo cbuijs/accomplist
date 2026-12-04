@@ -8862,7 +8862,6 @@
 .autoconfig.freshasite.com
 .autoconfig.frusky.de
 .autoconfig.wien.funkfeuer.at
-.autoconfig.xwx.me
 .autoconfig.fusebase.site
 .autoconfig.daemon.asia
 .autoconfig.dix.asia
@@ -9080,7 +9079,7 @@
 .autoconfig.heliohost.us
 .autoconfig.hepforge.org
 .autoconfig.onhercules.app
-.autoconfig.hercules-app.com
+.autoconfig.hercules.cloud
 .autoconfig.hercules-dev.com
 .autoconfig.here.now
 .autoconfig.herokuapp.com
@@ -10212,6 +10211,7 @@
 .autoconfig.streamlit.app
 .autoconfig.streamlitapp.com
 .autoconfig.try-snowplow.com
+.autoconfig.mysoftr.app
 .autoconfig.softr.app
 .autoconfig.mafelo.net
 .autoconfig.sol.site
@@ -10384,6 +10384,7 @@
 .autoconfig.lima-city.rocks
 .autoconfig.webspace.rocks
 .autoconfig.lima.zone
+.autoconfig.xwx.me
 .autoconfig.transurl.be
 .autoconfig.transurl.eu
 .autoconfig.site.transip.me
@@ -19398,7 +19399,6 @@
 ._autodiscover.freshasite.com
 ._autodiscover.frusky.de
 ._autodiscover.wien.funkfeuer.at
-._autodiscover.xwx.me
 ._autodiscover.fusebase.site
 ._autodiscover.daemon.asia
 ._autodiscover.dix.asia
@@ -19616,7 +19616,7 @@
 ._autodiscover.heliohost.us
 ._autodiscover.hepforge.org
 ._autodiscover.onhercules.app
-._autodiscover.hercules-app.com
+._autodiscover.hercules.cloud
 ._autodiscover.hercules-dev.com
 ._autodiscover.here.now
 ._autodiscover.herokuapp.com
@@ -20748,6 +20748,7 @@
 ._autodiscover.streamlit.app
 ._autodiscover.streamlitapp.com
 ._autodiscover.try-snowplow.com
+._autodiscover.mysoftr.app
 ._autodiscover.softr.app
 ._autodiscover.mafelo.net
 ._autodiscover.sol.site
@@ -20920,6 +20921,7 @@
 ._autodiscover.lima-city.rocks
 ._autodiscover.webspace.rocks
 ._autodiscover.lima.zone
+._autodiscover.xwx.me
 ._autodiscover.transurl.be
 ._autodiscover.transurl.eu
 ._autodiscover.site.transip.me
@@ -29934,7 +29936,6 @@
 .autodiscover.freshasite.com
 .autodiscover.frusky.de
 .autodiscover.wien.funkfeuer.at
-.autodiscover.xwx.me
 .autodiscover.fusebase.site
 .autodiscover.daemon.asia
 .autodiscover.dix.asia
@@ -30152,7 +30153,7 @@
 .autodiscover.heliohost.us
 .autodiscover.hepforge.org
 .autodiscover.onhercules.app
-.autodiscover.hercules-app.com
+.autodiscover.hercules.cloud
 .autodiscover.hercules-dev.com
 .autodiscover.here.now
 .autodiscover.herokuapp.com
@@ -31284,6 +31285,7 @@
 .autodiscover.streamlit.app
 .autodiscover.streamlitapp.com
 .autodiscover.try-snowplow.com
+.autodiscover.mysoftr.app
 .autodiscover.softr.app
 .autodiscover.mafelo.net
 .autodiscover.sol.site
@@ -31456,6 +31458,7 @@
 .autodiscover.lima-city.rocks
 .autodiscover.webspace.rocks
 .autodiscover.lima.zone
+.autodiscover.xwx.me
 .autodiscover.transurl.be
 .autodiscover.transurl.eu
 .autodiscover.site.transip.me
@@ -40470,7 +40473,6 @@
 .b._dns-sd.freshasite.com
 .b._dns-sd.frusky.de
 .b._dns-sd.wien.funkfeuer.at
-.b._dns-sd.xwx.me
 .b._dns-sd.fusebase.site
 .b._dns-sd.daemon.asia
 .b._dns-sd.dix.asia
@@ -40688,7 +40690,7 @@
 .b._dns-sd.heliohost.us
 .b._dns-sd.hepforge.org
 .b._dns-sd.onhercules.app
-.b._dns-sd.hercules-app.com
+.b._dns-sd.hercules.cloud
 .b._dns-sd.hercules-dev.com
 .b._dns-sd.here.now
 .b._dns-sd.herokuapp.com
@@ -41820,6 +41822,7 @@
 .b._dns-sd.streamlit.app
 .b._dns-sd.streamlitapp.com
 .b._dns-sd.try-snowplow.com
+.b._dns-sd.mysoftr.app
 .b._dns-sd.softr.app
 .b._dns-sd.mafelo.net
 .b._dns-sd.sol.site
@@ -41992,6 +41995,7 @@
 .b._dns-sd.lima-city.rocks
 .b._dns-sd.webspace.rocks
 .b._dns-sd.lima.zone
+.b._dns-sd.xwx.me
 .b._dns-sd.transurl.be
 .b._dns-sd.transurl.eu
 .b._dns-sd.site.transip.me
@@ -51006,7 +51010,6 @@
 .db._dns-sd.freshasite.com
 .db._dns-sd.frusky.de
 .db._dns-sd.wien.funkfeuer.at
-.db._dns-sd.xwx.me
 .db._dns-sd.fusebase.site
 .db._dns-sd.daemon.asia
 .db._dns-sd.dix.asia
@@ -51224,7 +51227,7 @@
 .db._dns-sd.heliohost.us
 .db._dns-sd.hepforge.org
 .db._dns-sd.onhercules.app
-.db._dns-sd.hercules-app.com
+.db._dns-sd.hercules.cloud
 .db._dns-sd.hercules-dev.com
 .db._dns-sd.here.now
 .db._dns-sd.herokuapp.com
@@ -52356,6 +52359,7 @@
 .db._dns-sd.streamlit.app
 .db._dns-sd.streamlitapp.com
 .db._dns-sd.try-snowplow.com
+.db._dns-sd.mysoftr.app
 .db._dns-sd.softr.app
 .db._dns-sd.mafelo.net
 .db._dns-sd.sol.site
@@ -52528,6 +52532,7 @@
 .db._dns-sd.lima-city.rocks
 .db._dns-sd.webspace.rocks
 .db._dns-sd.lima.zone
+.db._dns-sd.xwx.me
 .db._dns-sd.transurl.be
 .db._dns-sd.transurl.eu
 .db._dns-sd.site.transip.me
@@ -61542,7 +61547,6 @@
 .isatap.freshasite.com
 .isatap.frusky.de
 .isatap.wien.funkfeuer.at
-.isatap.xwx.me
 .isatap.fusebase.site
 .isatap.daemon.asia
 .isatap.dix.asia
@@ -61760,7 +61764,7 @@
 .isatap.heliohost.us
 .isatap.hepforge.org
 .isatap.onhercules.app
-.isatap.hercules-app.com
+.isatap.hercules.cloud
 .isatap.hercules-dev.com
 .isatap.here.now
 .isatap.herokuapp.com
@@ -62892,6 +62896,7 @@
 .isatap.streamlit.app
 .isatap.streamlitapp.com
 .isatap.try-snowplow.com
+.isatap.mysoftr.app
 .isatap.softr.app
 .isatap.mafelo.net
 .isatap.sol.site
@@ -63064,6 +63069,7 @@
 .isatap.lima-city.rocks
 .isatap.webspace.rocks
 .isatap.lima.zone
+.isatap.xwx.me
 .isatap.transurl.be
 .isatap.transurl.eu
 .isatap.site.transip.me
@@ -72078,7 +72084,6 @@
 .lb._dns-sd.freshasite.com
 .lb._dns-sd.frusky.de
 .lb._dns-sd.wien.funkfeuer.at
-.lb._dns-sd.xwx.me
 .lb._dns-sd.fusebase.site
 .lb._dns-sd.daemon.asia
 .lb._dns-sd.dix.asia
@@ -72296,7 +72301,7 @@
 .lb._dns-sd.heliohost.us
 .lb._dns-sd.hepforge.org
 .lb._dns-sd.onhercules.app
-.lb._dns-sd.hercules-app.com
+.lb._dns-sd.hercules.cloud
 .lb._dns-sd.hercules-dev.com
 .lb._dns-sd.here.now
 .lb._dns-sd.herokuapp.com
@@ -73428,6 +73433,7 @@
 .lb._dns-sd.streamlit.app
 .lb._dns-sd.streamlitapp.com
 .lb._dns-sd.try-snowplow.com
+.lb._dns-sd.mysoftr.app
 .lb._dns-sd.softr.app
 .lb._dns-sd.mafelo.net
 .lb._dns-sd.sol.site
@@ -73600,6 +73606,7 @@
 .lb._dns-sd.lima-city.rocks
 .lb._dns-sd.webspace.rocks
 .lb._dns-sd.lima.zone
+.lb._dns-sd.xwx.me
 .lb._dns-sd.transurl.be
 .lb._dns-sd.transurl.eu
 .lb._dns-sd.site.transip.me
@@ -82614,7 +82621,6 @@
 .wpad.freshasite.com
 .wpad.frusky.de
 .wpad.wien.funkfeuer.at
-.wpad.xwx.me
 .wpad.fusebase.site
 .wpad.daemon.asia
 .wpad.dix.asia
@@ -82832,7 +82838,7 @@
 .wpad.heliohost.us
 .wpad.hepforge.org
 .wpad.onhercules.app
-.wpad.hercules-app.com
+.wpad.hercules.cloud
 .wpad.hercules-dev.com
 .wpad.here.now
 .wpad.herokuapp.com
@@ -83964,6 +83970,7 @@
 .wpad.streamlit.app
 .wpad.streamlitapp.com
 .wpad.try-snowplow.com
+.wpad.mysoftr.app
 .wpad.softr.app
 .wpad.mafelo.net
 .wpad.sol.site
@@ -84136,6 +84143,7 @@
 .wpad.lima-city.rocks
 .wpad.webspace.rocks
 .wpad.lima.zone
+.wpad.xwx.me
 .wpad.transurl.be
 .wpad.transurl.eu
 .wpad.site.transip.me
@@ -93150,7 +93158,6 @@
 .wpad.tcp.freshasite.com
 .wpad.tcp.frusky.de
 .wpad.tcp.wien.funkfeuer.at
-.wpad.tcp.xwx.me
 .wpad.tcp.fusebase.site
 .wpad.tcp.daemon.asia
 .wpad.tcp.dix.asia
@@ -93368,7 +93375,7 @@
 .wpad.tcp.heliohost.us
 .wpad.tcp.hepforge.org
 .wpad.tcp.onhercules.app
-.wpad.tcp.hercules-app.com
+.wpad.tcp.hercules.cloud
 .wpad.tcp.hercules-dev.com
 .wpad.tcp.here.now
 .wpad.tcp.herokuapp.com
@@ -94500,6 +94507,7 @@
 .wpad.tcp.streamlit.app
 .wpad.tcp.streamlitapp.com
 .wpad.tcp.try-snowplow.com
+.wpad.tcp.mysoftr.app
 .wpad.tcp.softr.app
 .wpad.tcp.mafelo.net
 .wpad.tcp.sol.site
@@ -94672,6 +94680,7 @@
 .wpad.tcp.lima-city.rocks
 .wpad.tcp.webspace.rocks
 .wpad.tcp.lima.zone
+.wpad.tcp.xwx.me
 .wpad.tcp.transurl.be
 .wpad.tcp.transurl.eu
 .wpad.tcp.site.transip.me
