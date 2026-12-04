@@ -1,0 +1,16 @@
+; BIND RPZ whitelist
+$TTL 3600
+@ SOA dummy-1796363059-ns hostmaster 1796363059 12h 15m 3w 3h
+@ NS dummy-1796363059-ns
+dummy-1796363059-ns A 0.0.0.0
+dummy-1796363059-ns AAAA ::
+;
+; --- TLDS ---
+;
+; --- DOMAINS ---
+;
+; --- IPv4 ---
+;
+; --- IPv6 ---
+;
+; --- EOF ---
