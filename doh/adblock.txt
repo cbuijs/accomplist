@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Doh" AdBlock List (Top-N Version)
-! Version: 1796273196
+! Version: 1796360724
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/doh
 !
 ! WhiteList Domains:
@@ -407,7 +407,6 @@
 ||morbitzer.de^
 ||dns.murgi.de^
 ||dns.nick-slowinski.de^
-||doh.niyawe.de^
 ||dns.peb-schmidt.de^
 ||fuchur.pentament.de^
 ||adguard.pggns.de^
@@ -510,6 +509,7 @@
 ||axaxa.fun^
 ||ag.brianlee.fun^
 ||cloudbenders.fun^
+||cynntex.fun^
 ||dns.f4a.fun^
 ||jcdns.fun^
 ||doh.futa.gg^
@@ -1157,7 +1157,6 @@
 ||dns.sb^
 ||doh.sb^
 ||dns.butterfly87.sbs^
-||myatris.sbs^
 ||dns.haka.se^
 ||resolver.sunet.se^
 ||dns.9999.sg^
@@ -1196,6 +1195,7 @@
 ||blog.kimiblock.top^
 ||dns.lsho.top^
 ||najiakeji.top^
+||xholgm.top^
 ||agh.xinfeng16m.top^
 ||doh.funtopia.tv^
 ||emby.rasp.tv^
@@ -1255,7 +1255,6 @@
 ||dns.albony.xyz^
 ||dns.andrewnw.xyz^
 ||dns.d94.xyz^
-||do-39574-tr.xyz^
 ||doh.xyz^
 ||agh.dshubham.xyz^
 ||hole.elbschloss.xyz^
