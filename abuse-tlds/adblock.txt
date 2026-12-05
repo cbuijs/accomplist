@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1796360454
+! Version: 1796445885
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -870,8 +870,6 @@
 @@||hubcloud.lol^
 ! Sub-domain "io.lol" unblacklisted from domain "lol"
 @@||io.lol^
-! Sub-domain "kizuki.lol" unblacklisted from domain "lol"
-@@||kizuki.lol^
 ! Sub-domain "lemy.lol" unblacklisted from domain "lol"
 @@||lemy.lol^
 ! Sub-domain "library.lol" unblacklisted from domain "lol"
@@ -2106,6 +2104,8 @@
 @@||mnetplus.world^
 ! Sub-domain "mnr.world" unblacklisted from domain "world"
 @@||mnr.world^
+! Sub-domain "reasonstobecheerful.world" unblacklisted from domain "world"
+@@||reasonstobecheerful.world^
 ! Sub-domain "shitposter.world" unblacklisted from domain "world"
 @@||shitposter.world^
 ! Sub-domain "tokki.world" unblacklisted from domain "world"
