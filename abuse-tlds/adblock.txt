@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1796791415
+! Version: 1796877917
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -368,6 +368,8 @@
 @@||baby-beamup.club^
 ! Sub-domain "chinaq.club" unblacklisted from domain "club"
 @@||chinaq.club^
+! Sub-domain "circulovicioso.club" unblacklisted from domain "club"
+@@||circulovicioso.club^
 ! Sub-domain "ctrl-c.club" unblacklisted from domain "club"
 @@||ctrl-c.club^
 ! Sub-domain "debian.club" unblacklisted from domain "club"
@@ -1183,6 +1185,8 @@
 @@||r.parts^
 ! Sub-domain "ducks.party" unblacklisted from domain "party"
 @@||ducks.party^
+! Sub-domain "megadance.party" unblacklisted from domain "party"
+@@||megadance.party^
 ! Sub-domain "mstdn.party" unblacklisted from domain "party"
 @@||mstdn.party^
 ! Sub-domain "ntc.party" unblacklisted from domain "party"
