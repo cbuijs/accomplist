@@ -9584,6 +9584,8 @@
 .autoconfig.csx.cc
 .autoconfig.miren.app
 .autoconfig.miren.systems
+.autoconfig.apps.mistral.run
+.autoconfig.cloud.mistral.run
 .autoconfig.mydbserver.com
 .autoconfig.webspaceconfig.de
 .autoconfig.mittwald.info
@@ -20157,6 +20159,8 @@
 ._autodiscover.csx.cc
 ._autodiscover.miren.app
 ._autodiscover.miren.systems
+._autodiscover.apps.mistral.run
+._autodiscover.cloud.mistral.run
 ._autodiscover.mydbserver.com
 ._autodiscover.webspaceconfig.de
 ._autodiscover.mittwald.info
@@ -30730,6 +30734,8 @@
 .autodiscover.csx.cc
 .autodiscover.miren.app
 .autodiscover.miren.systems
+.autodiscover.apps.mistral.run
+.autodiscover.cloud.mistral.run
 .autodiscover.mydbserver.com
 .autodiscover.webspaceconfig.de
 .autodiscover.mittwald.info
@@ -41303,6 +41309,8 @@
 .b._dns-sd.csx.cc
 .b._dns-sd.miren.app
 .b._dns-sd.miren.systems
+.b._dns-sd.apps.mistral.run
+.b._dns-sd.cloud.mistral.run
 .b._dns-sd.mydbserver.com
 .b._dns-sd.webspaceconfig.de
 .b._dns-sd.mittwald.info
@@ -51876,6 +51884,8 @@
 .db._dns-sd.csx.cc
 .db._dns-sd.miren.app
 .db._dns-sd.miren.systems
+.db._dns-sd.apps.mistral.run
+.db._dns-sd.cloud.mistral.run
 .db._dns-sd.mydbserver.com
 .db._dns-sd.webspaceconfig.de
 .db._dns-sd.mittwald.info
@@ -62449,6 +62459,8 @@
 .isatap.csx.cc
 .isatap.miren.app
 .isatap.miren.systems
+.isatap.apps.mistral.run
+.isatap.cloud.mistral.run
 .isatap.mydbserver.com
 .isatap.webspaceconfig.de
 .isatap.mittwald.info
@@ -73022,6 +73034,8 @@
 .lb._dns-sd.csx.cc
 .lb._dns-sd.miren.app
 .lb._dns-sd.miren.systems
+.lb._dns-sd.apps.mistral.run
+.lb._dns-sd.cloud.mistral.run
 .lb._dns-sd.mydbserver.com
 .lb._dns-sd.webspaceconfig.de
 .lb._dns-sd.mittwald.info
@@ -83595,6 +83609,8 @@
 .wpad.csx.cc
 .wpad.miren.app
 .wpad.miren.systems
+.wpad.apps.mistral.run
+.wpad.cloud.mistral.run
 .wpad.mydbserver.com
 .wpad.webspaceconfig.de
 .wpad.mittwald.info
@@ -94168,6 +94184,8 @@
 .wpad.tcp.csx.cc
 .wpad.tcp.miren.app
 .wpad.tcp.miren.systems
+.wpad.tcp.apps.mistral.run
+.wpad.tcp.cloud.mistral.run
 .wpad.tcp.mydbserver.com
 .wpad.tcp.webspaceconfig.de
 .wpad.tcp.mittwald.info
