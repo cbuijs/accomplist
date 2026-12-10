@@ -19,7 +19,6 @@ dns.digitale-gesellschaft.ch
 dns1.digitale-gesellschaft.ch
 dns2.digitale-gesellschaft.ch
 doh.immerda.ch
-us1.dns.lavate.ch
 doh.quickline.ch
 dot.quickline.ch
 dns.simplylinux.ch
@@ -53,6 +52,7 @@ dandelionsprout.asuscomm.com
 antivirus.bebasid.com
 dns.bebasid.com
 internetsehat.bebasid.com
+dns.bezmezhau.com
 doh-de.blahdns.com
 doh-sg.blahdns.com
 dot-de.blahdns.com
@@ -147,7 +147,6 @@ fdns2.dismail.de
 dnsforge.de
 dns.dnshome.de
 dns.dremaxx.de
-dns.dyn1.de
 opennic1.eth-services.de
 dns.ffnw.de
 doh.funil.de
@@ -174,6 +173,7 @@ child-noads.joindns4.eu
 noads.joindns4.eu
 protective.joindns4.eu
 unfiltered.joindns4.eu
+ledns.eu
 lelux.fi
 ns.nwps.fi
 doh.42l.fr
@@ -233,6 +233,7 @@ doh.domreg.lt
 dns.circl.lu
 dnspub.restena.lu
 doh.nic.lv
+ns.00dani.me
 ibksturm.synology.me
 ihctw.synology.me
 res-acst1.absolight.net
@@ -298,23 +299,12 @@ au-syd-w-f-1.nashkan.net
 de-fra-w-p-1.nashkan.net
 de-fsn-w-p-1.nashkan.net
 fi-hel-w-f-2.nashkan.net
-gb-cov-w-f-1.nashkan.net
-gb-cov-w-p-1.nashkan.net
 kz-pav-w-p-1.nashkan.net
 ro-buc-w-f-1.nashkan.net
 ro-buc-w-p-1.nashkan.net
 sg-w-f-1.nashkan.net
-sg-w-p-1.nashkan.net
-us-chi-w-f-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-f-1.nashkan.net
-us-kan-w-p-1.nashkan.net
-us-nyc-w-f-1.nashkan.net
-us-nyc-w-p-1.nashkan.net
 us-saj-w-f-1.nashkan.net
 us-saj-w-p-1.nashkan.net
 kiri.nonexiste.net
@@ -377,6 +367,7 @@ arashi.net.eu.org
 sukidayo.eu.org
 dns.api.globus.org
 dns.api.preview.globus.org
+ctif.hagezi.org
 juuri.hagezi.org
 root.hagezi.org
 wurzn.hagezi.org
