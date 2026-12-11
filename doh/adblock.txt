@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Doh" AdBlock List (Top-N Version)
-! Version: 1796878176
+! Version: 1796964657
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/doh
 !
 ! WhiteList Domains:
@@ -58,6 +58,7 @@
 ||v.qdev.cc^
 ||xenergy.cc^
 ||dns.keweon.center^
+||deep-henchman-excuse.cfd^
 ||dns.chenu.ch^
 ||c.cicitt.ch^
 ||dns.digitale-gesellschaft.ch^
@@ -199,7 +200,6 @@
 ||open.dns.dremaxx.com^
 ||easyhandshake.com^
 ||dns.easyhns.com^
-||dns.edgeburnmedia.com^
 ||dns.efficientdocuments.com^
 ||dns.ekinao.com^
 ||dns.enzonix.com^
@@ -414,6 +414,7 @@
 ||morbitzer.de^
 ||dns.murgi.de^
 ||dns.nick-slowinski.de^
+||doh.niyawe.de^
 ||dns.peb-schmidt.de^
 ||fuchur.pentament.de^
 ||adguard.pggns.de^
@@ -517,6 +518,7 @@
 ||axaxa.fun^
 ||ag.brianlee.fun^
 ||cloudbenders.fun^
+||cynntex.fun^
 ||dns.f4a.fun^
 ||jcdns.fun^
 ||doh.futa.gg^
@@ -617,8 +619,6 @@
 ||galileo.math.unipd.it^
 ||dns.moklav.co.jp^
 ||iij.jp^
-||dns.cctld.kg^
-||ns.net.kg^
 ||dns.eliv.kr^
 ||adblock.leenit.kr^
 ||dns.nako.kr^
@@ -701,6 +701,7 @@
 ||per.adfilter.net^
 ||syd.adfilter.net^
 ||ahadns.net^
+||adguard.ajinga.net^
 ||dnses.alekberg.net^
 ||dnsnl.alekberg.net^
 ||dnsse.alekberg.net^
@@ -795,7 +796,6 @@
 ||ae-fuj-w-p-2.nashkan.net^
 ||ae-fuj-w-p-3.nashkan.net^
 ||au-syd-w-f-1.nashkan.net^
-||de-fra-w-p-1.nashkan.net^
 ||de-fsn-w-p-1.nashkan.net^
 ||fi-hel-w-f-2.nashkan.net^
 ||kz-pav-w-p-1.nashkan.net^
@@ -854,6 +854,7 @@
 ||safe.dot.dns.yandex.net^
 ||dns.yuu-g.net^
 ||dns.daemon.za.net^
+||dns.edgy.network^
 ||adblock.mydns.network^
 ||family.mydns.network^
 ||freedom.mydns.network^
@@ -1151,11 +1152,13 @@
 ||dns.sb^
 ||doh.sb^
 ||dns.butterfly87.sbs^
+||myatris.sbs^
 ||dns.haka.se^
 ||resolver.sunet.se^
 ||dns.9999.sg^
 ||dns.moog.sh^
 ||dns.rin.sh^
+||hfgx.shop^
 ||moamao.shop^
 ||paradise-human.shop^
 ||callies-online.site^
@@ -1177,6 +1180,7 @@
 ||crypto.sx^
 ||3jjxxl.tech^
 ||dns.conversoempire.tech^
+||dns.cybertonic.tech^
 ||dns.daarrk.tech^
 ||qqmcfw.tech^
 ||dns.startupstack.tech^
@@ -1188,8 +1192,10 @@
 ||dns.chromeina.top^
 ||droyd.top^
 ||blog.kimiblock.top^
+||lesuo.top^
 ||dns.lsho.top^
 ||najiakeji.top^
+||xholgm.top^
 ||agh.xinfeng16m.top^
 ||doh.funtopia.tv^
 ||emby.rasp.tv^
@@ -1249,6 +1255,7 @@
 ||dns.albony.xyz^
 ||dns.andrewnw.xyz^
 ||dns.d94.xyz^
+||do-39574-tr.xyz^
 ||doh.xyz^
 ||agh.dshubham.xyz^
 ||hole.elbschloss.xyz^
@@ -1265,6 +1272,7 @@
 ||adguard.kantinyoyok.xyz^
 ||dns.kerekes.xyz^
 ||ko-18948-tr.xyz^
+||kx-97795-tr.xyz^
 ||lukscasino-542-tr.xyz^
 ||dns.maolaohei.xyz^
 ||maqgie.xyz^
