@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1796964404
+! Version: 1797052386
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -575,6 +575,8 @@
 @@||hns.family^
 ! Sub-domain "ktr.fan" unblacklisted from domain "fan"
 @@||ktr.fan^
+! Sub-domain "lemmy.fan" unblacklisted from domain "fan"
+@@||lemmy.fan^
 ! Sub-domain "os.fan" unblacklisted from domain "fan"
 @@||os.fan^
 ! Sub-domain "haal.fashion" unblacklisted from domain "fashion"
@@ -1610,8 +1612,6 @@
 @@||momonster.space^
 ! Sub-domain "nitter.space" unblacklisted from domain "space"
 @@||nitter.space^
-! Sub-domain "nuvioapp.space" unblacklisted from domain "space"
-@@||nuvioapp.space^
 ! Sub-domain "ocr.space" unblacklisted from domain "space"
 @@||ocr.space^
 ! Sub-domain "oldbytes.space" unblacklisted from domain "space"
