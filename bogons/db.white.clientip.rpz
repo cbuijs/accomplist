@@ -1,0 +1,20 @@
+; BIND RPZ whitelist
+$TTL 3600
+@ SOA dummy-1797037744-ns hostmaster 1797037744 12h 15m 3w 3h
+@ NS dummy-1797037744-ns
+dummy-1797037744-ns A 0.0.0.0
+dummy-1797037744-ns AAAA ::
+;
+; --- TLDS ---
+;
+; --- DOMAINS ---
+www.cidr-report.org CNAME .
+*.www.cidr-report.org CNAME .
+www.team-cymru.org CNAME .
+*.www.team-cymru.org CNAME .
+;
+; --- IPv4 ---
+;
+; --- IPv6 ---
+;
+; --- EOF ---
