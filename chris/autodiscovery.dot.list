@@ -7009,6 +7009,7 @@
 .autoconfig.edgekey-staging.net
 .autoconfig.edgesuite.net
 .autoconfig.edgesuite-staging.net
+.autoconfig.onakuru.app
 .autoconfig.barsy.ca
 .autoconfig.compute.estate
 .autoconfig.alces.network
@@ -7923,6 +7924,7 @@
 .autoconfig.cdn.amba.host
 .autoconfig.fn.amba.host
 .autoconfig.go.amba.host
+.autoconfig.withamp.app
 .autoconfig.onamp.dev
 .autoconfig.opentunnel.xyz
 .autoconfig.antagonist.cloud
@@ -8160,6 +8162,7 @@
 .autoconfig.otap.co
 .autoconfig.co.ca
 .autoconfig.co.com
+.autoconfig.codara.cloud
 .autoconfig.sch.ac
 .autoconfig.dev.cv
 .autoconfig.store.cv
@@ -9293,7 +9296,6 @@
 .autoconfig.j.scaleforce.net
 .autoconfig.sdscloud.pl
 .autoconfig.unicloud.pl
-.autoconfig.mircloud.ru
 .autoconfig.enscaled.sg
 .autoconfig.jele.site
 .autoconfig.jelastic.team
@@ -9358,6 +9360,8 @@
 .autoconfig.on-vapor.com
 .autoconfig.eth.limo
 .autoconfig.eth.link
+.autoconfig.layerbase.tech
+.autoconfig.app.layerbase.tech
 .autoconfig.git-repos.de
 .autoconfig.lcube-server.de
 .autoconfig.svn-repos.de
@@ -9471,6 +9475,7 @@
 .autoconfig.hra.health
 .autoconfig.medusajs.app
 .autoconfig.medusajs.site
+.autoconfig.meetsurge.page
 .autoconfig.miniserver.com
 .autoconfig.memset.net
 .autoconfig.messerli.app
@@ -10231,11 +10236,6 @@
 .autoconfig.wz.io
 .autoconfig.wz.org
 .autoconfig.mo-siemens.io
-.autoconfig.1kapp.com
-.autoconfig.appchizi.com
-.autoconfig.applinzi.com
-.autoconfig.sinaapp.com
-.autoconfig.vipsinaapp.com
 .autoconfig.siteleaf.net
 .autoconfig.skyscribe.site
 .autoconfig.sliplane.app
@@ -10313,6 +10313,7 @@
 .autoconfig.novecore.site
 .autoconfig.staticrun.app
 .autoconfig.statichost.page
+.autoconfig.statikcms.app
 .autoconfig.feedback.ac
 .autoconfig.forms.ac
 .autoconfig.assessments.cx
@@ -10463,6 +10464,7 @@
 .autoconfig.rs.ba
 .autoconfig.bielsko.pl
 .autoconfig.unrent.page
+.autoconfig.tun.unrent.page
 .autoconfig.urown.cloud
 .autoconfig.dnsupdate.info
 .autoconfig.us.org
@@ -10509,6 +10511,7 @@
 .autoconfig.cpanel.site
 .autoconfig.wpsquared.site
 .autoconfig.wadl.top
+.autoconfig.kk5.uk
 .autoconfig.wwxx.uk
 .autoconfig.remotewd.com
 .autoconfig.editor-canvas.weweb.app
@@ -10565,6 +10568,7 @@
 .autoconfig.demon.nl
 .autoconfig.xs4all.space
 .autoconfig.xtooldevice.com
+.autoconfig.bkk1.xverstorage.com
 .autoconfig.xver.run
 .autoconfig.yandexcloud.net
 .autoconfig.storage.yandexcloud.net
@@ -10594,7 +10598,6 @@
 .autoconfig.enterprisecloud.nu
 .autoconfig.zite.so
 .autoconfig.zone.id
-.autoconfig.nett.to
 .autoconfig.zabc.net
 .autoconfig.zz.ac
 .autoconfig.zzo.kr
@@ -17609,6 +17612,7 @@
 ._autodiscover.edgekey-staging.net
 ._autodiscover.edgesuite.net
 ._autodiscover.edgesuite-staging.net
+._autodiscover.onakuru.app
 ._autodiscover.barsy.ca
 ._autodiscover.compute.estate
 ._autodiscover.alces.network
@@ -18523,6 +18527,7 @@
 ._autodiscover.cdn.amba.host
 ._autodiscover.fn.amba.host
 ._autodiscover.go.amba.host
+._autodiscover.withamp.app
 ._autodiscover.onamp.dev
 ._autodiscover.opentunnel.xyz
 ._autodiscover.antagonist.cloud
@@ -18760,6 +18765,7 @@
 ._autodiscover.otap.co
 ._autodiscover.co.ca
 ._autodiscover.co.com
+._autodiscover.codara.cloud
 ._autodiscover.sch.ac
 ._autodiscover.dev.cv
 ._autodiscover.store.cv
@@ -19893,7 +19899,6 @@
 ._autodiscover.j.scaleforce.net
 ._autodiscover.sdscloud.pl
 ._autodiscover.unicloud.pl
-._autodiscover.mircloud.ru
 ._autodiscover.enscaled.sg
 ._autodiscover.jele.site
 ._autodiscover.jelastic.team
@@ -19958,6 +19963,8 @@
 ._autodiscover.on-vapor.com
 ._autodiscover.eth.limo
 ._autodiscover.eth.link
+._autodiscover.layerbase.tech
+._autodiscover.app.layerbase.tech
 ._autodiscover.git-repos.de
 ._autodiscover.lcube-server.de
 ._autodiscover.svn-repos.de
@@ -20071,6 +20078,7 @@
 ._autodiscover.hra.health
 ._autodiscover.medusajs.app
 ._autodiscover.medusajs.site
+._autodiscover.meetsurge.page
 ._autodiscover.miniserver.com
 ._autodiscover.memset.net
 ._autodiscover.messerli.app
@@ -20831,11 +20839,6 @@
 ._autodiscover.wz.io
 ._autodiscover.wz.org
 ._autodiscover.mo-siemens.io
-._autodiscover.1kapp.com
-._autodiscover.appchizi.com
-._autodiscover.applinzi.com
-._autodiscover.sinaapp.com
-._autodiscover.vipsinaapp.com
 ._autodiscover.siteleaf.net
 ._autodiscover.skyscribe.site
 ._autodiscover.sliplane.app
@@ -20913,6 +20916,7 @@
 ._autodiscover.novecore.site
 ._autodiscover.staticrun.app
 ._autodiscover.statichost.page
+._autodiscover.statikcms.app
 ._autodiscover.feedback.ac
 ._autodiscover.forms.ac
 ._autodiscover.assessments.cx
@@ -21063,6 +21067,7 @@
 ._autodiscover.rs.ba
 ._autodiscover.bielsko.pl
 ._autodiscover.unrent.page
+._autodiscover.tun.unrent.page
 ._autodiscover.urown.cloud
 ._autodiscover.dnsupdate.info
 ._autodiscover.us.org
@@ -21109,6 +21114,7 @@
 ._autodiscover.cpanel.site
 ._autodiscover.wpsquared.site
 ._autodiscover.wadl.top
+._autodiscover.kk5.uk
 ._autodiscover.wwxx.uk
 ._autodiscover.remotewd.com
 ._autodiscover.editor-canvas.weweb.app
@@ -21165,6 +21171,7 @@
 ._autodiscover.demon.nl
 ._autodiscover.xs4all.space
 ._autodiscover.xtooldevice.com
+._autodiscover.bkk1.xverstorage.com
 ._autodiscover.xver.run
 ._autodiscover.yandexcloud.net
 ._autodiscover.storage.yandexcloud.net
@@ -21194,7 +21201,6 @@
 ._autodiscover.enterprisecloud.nu
 ._autodiscover.zite.so
 ._autodiscover.zone.id
-._autodiscover.nett.to
 ._autodiscover.zabc.net
 ._autodiscover.zz.ac
 ._autodiscover.zzo.kr
@@ -28209,6 +28215,7 @@
 .autodiscover.edgekey-staging.net
 .autodiscover.edgesuite.net
 .autodiscover.edgesuite-staging.net
+.autodiscover.onakuru.app
 .autodiscover.barsy.ca
 .autodiscover.compute.estate
 .autodiscover.alces.network
@@ -29123,6 +29130,7 @@
 .autodiscover.cdn.amba.host
 .autodiscover.fn.amba.host
 .autodiscover.go.amba.host
+.autodiscover.withamp.app
 .autodiscover.onamp.dev
 .autodiscover.opentunnel.xyz
 .autodiscover.antagonist.cloud
@@ -29360,6 +29368,7 @@
 .autodiscover.otap.co
 .autodiscover.co.ca
 .autodiscover.co.com
+.autodiscover.codara.cloud
 .autodiscover.sch.ac
 .autodiscover.dev.cv
 .autodiscover.store.cv
@@ -30493,7 +30502,6 @@
 .autodiscover.j.scaleforce.net
 .autodiscover.sdscloud.pl
 .autodiscover.unicloud.pl
-.autodiscover.mircloud.ru
 .autodiscover.enscaled.sg
 .autodiscover.jele.site
 .autodiscover.jelastic.team
@@ -30558,6 +30566,8 @@
 .autodiscover.on-vapor.com
 .autodiscover.eth.limo
 .autodiscover.eth.link
+.autodiscover.layerbase.tech
+.autodiscover.app.layerbase.tech
 .autodiscover.git-repos.de
 .autodiscover.lcube-server.de
 .autodiscover.svn-repos.de
@@ -30671,6 +30681,7 @@
 .autodiscover.hra.health
 .autodiscover.medusajs.app
 .autodiscover.medusajs.site
+.autodiscover.meetsurge.page
 .autodiscover.miniserver.com
 .autodiscover.memset.net
 .autodiscover.messerli.app
@@ -31431,11 +31442,6 @@
 .autodiscover.wz.io
 .autodiscover.wz.org
 .autodiscover.mo-siemens.io
-.autodiscover.1kapp.com
-.autodiscover.appchizi.com
-.autodiscover.applinzi.com
-.autodiscover.sinaapp.com
-.autodiscover.vipsinaapp.com
 .autodiscover.siteleaf.net
 .autodiscover.skyscribe.site
 .autodiscover.sliplane.app
@@ -31513,6 +31519,7 @@
 .autodiscover.novecore.site
 .autodiscover.staticrun.app
 .autodiscover.statichost.page
+.autodiscover.statikcms.app
 .autodiscover.feedback.ac
 .autodiscover.forms.ac
 .autodiscover.assessments.cx
@@ -31663,6 +31670,7 @@
 .autodiscover.rs.ba
 .autodiscover.bielsko.pl
 .autodiscover.unrent.page
+.autodiscover.tun.unrent.page
 .autodiscover.urown.cloud
 .autodiscover.dnsupdate.info
 .autodiscover.us.org
@@ -31709,6 +31717,7 @@
 .autodiscover.cpanel.site
 .autodiscover.wpsquared.site
 .autodiscover.wadl.top
+.autodiscover.kk5.uk
 .autodiscover.wwxx.uk
 .autodiscover.remotewd.com
 .autodiscover.editor-canvas.weweb.app
@@ -31765,6 +31774,7 @@
 .autodiscover.demon.nl
 .autodiscover.xs4all.space
 .autodiscover.xtooldevice.com
+.autodiscover.bkk1.xverstorage.com
 .autodiscover.xver.run
 .autodiscover.yandexcloud.net
 .autodiscover.storage.yandexcloud.net
@@ -31794,7 +31804,6 @@
 .autodiscover.enterprisecloud.nu
 .autodiscover.zite.so
 .autodiscover.zone.id
-.autodiscover.nett.to
 .autodiscover.zabc.net
 .autodiscover.zz.ac
 .autodiscover.zzo.kr
@@ -38809,6 +38818,7 @@
 .b._dns-sd.edgekey-staging.net
 .b._dns-sd.edgesuite.net
 .b._dns-sd.edgesuite-staging.net
+.b._dns-sd.onakuru.app
 .b._dns-sd.barsy.ca
 .b._dns-sd.compute.estate
 .b._dns-sd.alces.network
@@ -39723,6 +39733,7 @@
 .b._dns-sd.cdn.amba.host
 .b._dns-sd.fn.amba.host
 .b._dns-sd.go.amba.host
+.b._dns-sd.withamp.app
 .b._dns-sd.onamp.dev
 .b._dns-sd.opentunnel.xyz
 .b._dns-sd.antagonist.cloud
@@ -39960,6 +39971,7 @@
 .b._dns-sd.otap.co
 .b._dns-sd.co.ca
 .b._dns-sd.co.com
+.b._dns-sd.codara.cloud
 .b._dns-sd.sch.ac
 .b._dns-sd.dev.cv
 .b._dns-sd.store.cv
@@ -41093,7 +41105,6 @@
 .b._dns-sd.j.scaleforce.net
 .b._dns-sd.sdscloud.pl
 .b._dns-sd.unicloud.pl
-.b._dns-sd.mircloud.ru
 .b._dns-sd.enscaled.sg
 .b._dns-sd.jele.site
 .b._dns-sd.jelastic.team
@@ -41158,6 +41169,8 @@
 .b._dns-sd.on-vapor.com
 .b._dns-sd.eth.limo
 .b._dns-sd.eth.link
+.b._dns-sd.layerbase.tech
+.b._dns-sd.app.layerbase.tech
 .b._dns-sd.git-repos.de
 .b._dns-sd.lcube-server.de
 .b._dns-sd.svn-repos.de
@@ -41271,6 +41284,7 @@
 .b._dns-sd.hra.health
 .b._dns-sd.medusajs.app
 .b._dns-sd.medusajs.site
+.b._dns-sd.meetsurge.page
 .b._dns-sd.miniserver.com
 .b._dns-sd.memset.net
 .b._dns-sd.messerli.app
@@ -42031,11 +42045,6 @@
 .b._dns-sd.wz.io
 .b._dns-sd.wz.org
 .b._dns-sd.mo-siemens.io
-.b._dns-sd.1kapp.com
-.b._dns-sd.appchizi.com
-.b._dns-sd.applinzi.com
-.b._dns-sd.sinaapp.com
-.b._dns-sd.vipsinaapp.com
 .b._dns-sd.siteleaf.net
 .b._dns-sd.skyscribe.site
 .b._dns-sd.sliplane.app
@@ -42113,6 +42122,7 @@
 .b._dns-sd.novecore.site
 .b._dns-sd.staticrun.app
 .b._dns-sd.statichost.page
+.b._dns-sd.statikcms.app
 .b._dns-sd.feedback.ac
 .b._dns-sd.forms.ac
 .b._dns-sd.assessments.cx
@@ -42263,6 +42273,7 @@
 .b._dns-sd.rs.ba
 .b._dns-sd.bielsko.pl
 .b._dns-sd.unrent.page
+.b._dns-sd.tun.unrent.page
 .b._dns-sd.urown.cloud
 .b._dns-sd.dnsupdate.info
 .b._dns-sd.us.org
@@ -42309,6 +42320,7 @@
 .b._dns-sd.cpanel.site
 .b._dns-sd.wpsquared.site
 .b._dns-sd.wadl.top
+.b._dns-sd.kk5.uk
 .b._dns-sd.wwxx.uk
 .b._dns-sd.remotewd.com
 .b._dns-sd.editor-canvas.weweb.app
@@ -42365,6 +42377,7 @@
 .b._dns-sd.demon.nl
 .b._dns-sd.xs4all.space
 .b._dns-sd.xtooldevice.com
+.b._dns-sd.bkk1.xverstorage.com
 .b._dns-sd.xver.run
 .b._dns-sd.yandexcloud.net
 .b._dns-sd.storage.yandexcloud.net
@@ -42394,7 +42407,6 @@
 .b._dns-sd.enterprisecloud.nu
 .b._dns-sd.zite.so
 .b._dns-sd.zone.id
-.b._dns-sd.nett.to
 .b._dns-sd.zabc.net
 .b._dns-sd.zz.ac
 .b._dns-sd.zzo.kr
@@ -49409,6 +49421,7 @@
 .db._dns-sd.edgekey-staging.net
 .db._dns-sd.edgesuite.net
 .db._dns-sd.edgesuite-staging.net
+.db._dns-sd.onakuru.app
 .db._dns-sd.barsy.ca
 .db._dns-sd.compute.estate
 .db._dns-sd.alces.network
@@ -50323,6 +50336,7 @@
 .db._dns-sd.cdn.amba.host
 .db._dns-sd.fn.amba.host
 .db._dns-sd.go.amba.host
+.db._dns-sd.withamp.app
 .db._dns-sd.onamp.dev
 .db._dns-sd.opentunnel.xyz
 .db._dns-sd.antagonist.cloud
@@ -50560,6 +50574,7 @@
 .db._dns-sd.otap.co
 .db._dns-sd.co.ca
 .db._dns-sd.co.com
+.db._dns-sd.codara.cloud
 .db._dns-sd.sch.ac
 .db._dns-sd.dev.cv
 .db._dns-sd.store.cv
@@ -51693,7 +51708,6 @@
 .db._dns-sd.j.scaleforce.net
 .db._dns-sd.sdscloud.pl
 .db._dns-sd.unicloud.pl
-.db._dns-sd.mircloud.ru
 .db._dns-sd.enscaled.sg
 .db._dns-sd.jele.site
 .db._dns-sd.jelastic.team
@@ -51758,6 +51772,8 @@
 .db._dns-sd.on-vapor.com
 .db._dns-sd.eth.limo
 .db._dns-sd.eth.link
+.db._dns-sd.layerbase.tech
+.db._dns-sd.app.layerbase.tech
 .db._dns-sd.git-repos.de
 .db._dns-sd.lcube-server.de
 .db._dns-sd.svn-repos.de
@@ -51871,6 +51887,7 @@
 .db._dns-sd.hra.health
 .db._dns-sd.medusajs.app
 .db._dns-sd.medusajs.site
+.db._dns-sd.meetsurge.page
 .db._dns-sd.miniserver.com
 .db._dns-sd.memset.net
 .db._dns-sd.messerli.app
@@ -52631,11 +52648,6 @@
 .db._dns-sd.wz.io
 .db._dns-sd.wz.org
 .db._dns-sd.mo-siemens.io
-.db._dns-sd.1kapp.com
-.db._dns-sd.appchizi.com
-.db._dns-sd.applinzi.com
-.db._dns-sd.sinaapp.com
-.db._dns-sd.vipsinaapp.com
 .db._dns-sd.siteleaf.net
 .db._dns-sd.skyscribe.site
 .db._dns-sd.sliplane.app
@@ -52713,6 +52725,7 @@
 .db._dns-sd.novecore.site
 .db._dns-sd.staticrun.app
 .db._dns-sd.statichost.page
+.db._dns-sd.statikcms.app
 .db._dns-sd.feedback.ac
 .db._dns-sd.forms.ac
 .db._dns-sd.assessments.cx
@@ -52863,6 +52876,7 @@
 .db._dns-sd.rs.ba
 .db._dns-sd.bielsko.pl
 .db._dns-sd.unrent.page
+.db._dns-sd.tun.unrent.page
 .db._dns-sd.urown.cloud
 .db._dns-sd.dnsupdate.info
 .db._dns-sd.us.org
@@ -52909,6 +52923,7 @@
 .db._dns-sd.cpanel.site
 .db._dns-sd.wpsquared.site
 .db._dns-sd.wadl.top
+.db._dns-sd.kk5.uk
 .db._dns-sd.wwxx.uk
 .db._dns-sd.remotewd.com
 .db._dns-sd.editor-canvas.weweb.app
@@ -52965,6 +52980,7 @@
 .db._dns-sd.demon.nl
 .db._dns-sd.xs4all.space
 .db._dns-sd.xtooldevice.com
+.db._dns-sd.bkk1.xverstorage.com
 .db._dns-sd.xver.run
 .db._dns-sd.yandexcloud.net
 .db._dns-sd.storage.yandexcloud.net
@@ -52994,7 +53010,6 @@
 .db._dns-sd.enterprisecloud.nu
 .db._dns-sd.zite.so
 .db._dns-sd.zone.id
-.db._dns-sd.nett.to
 .db._dns-sd.zabc.net
 .db._dns-sd.zz.ac
 .db._dns-sd.zzo.kr
@@ -60009,6 +60024,7 @@
 .isatap.edgekey-staging.net
 .isatap.edgesuite.net
 .isatap.edgesuite-staging.net
+.isatap.onakuru.app
 .isatap.barsy.ca
 .isatap.compute.estate
 .isatap.alces.network
@@ -60923,6 +60939,7 @@
 .isatap.cdn.amba.host
 .isatap.fn.amba.host
 .isatap.go.amba.host
+.isatap.withamp.app
 .isatap.onamp.dev
 .isatap.opentunnel.xyz
 .isatap.antagonist.cloud
@@ -61160,6 +61177,7 @@
 .isatap.otap.co
 .isatap.co.ca
 .isatap.co.com
+.isatap.codara.cloud
 .isatap.sch.ac
 .isatap.dev.cv
 .isatap.store.cv
@@ -62293,7 +62311,6 @@
 .isatap.j.scaleforce.net
 .isatap.sdscloud.pl
 .isatap.unicloud.pl
-.isatap.mircloud.ru
 .isatap.enscaled.sg
 .isatap.jele.site
 .isatap.jelastic.team
@@ -62358,6 +62375,8 @@
 .isatap.on-vapor.com
 .isatap.eth.limo
 .isatap.eth.link
+.isatap.layerbase.tech
+.isatap.app.layerbase.tech
 .isatap.git-repos.de
 .isatap.lcube-server.de
 .isatap.svn-repos.de
@@ -62471,6 +62490,7 @@
 .isatap.hra.health
 .isatap.medusajs.app
 .isatap.medusajs.site
+.isatap.meetsurge.page
 .isatap.miniserver.com
 .isatap.memset.net
 .isatap.messerli.app
@@ -63231,11 +63251,6 @@
 .isatap.wz.io
 .isatap.wz.org
 .isatap.mo-siemens.io
-.isatap.1kapp.com
-.isatap.appchizi.com
-.isatap.applinzi.com
-.isatap.sinaapp.com
-.isatap.vipsinaapp.com
 .isatap.siteleaf.net
 .isatap.skyscribe.site
 .isatap.sliplane.app
@@ -63313,6 +63328,7 @@
 .isatap.novecore.site
 .isatap.staticrun.app
 .isatap.statichost.page
+.isatap.statikcms.app
 .isatap.feedback.ac
 .isatap.forms.ac
 .isatap.assessments.cx
@@ -63463,6 +63479,7 @@
 .isatap.rs.ba
 .isatap.bielsko.pl
 .isatap.unrent.page
+.isatap.tun.unrent.page
 .isatap.urown.cloud
 .isatap.dnsupdate.info
 .isatap.us.org
@@ -63509,6 +63526,7 @@
 .isatap.cpanel.site
 .isatap.wpsquared.site
 .isatap.wadl.top
+.isatap.kk5.uk
 .isatap.wwxx.uk
 .isatap.remotewd.com
 .isatap.editor-canvas.weweb.app
@@ -63565,6 +63583,7 @@
 .isatap.demon.nl
 .isatap.xs4all.space
 .isatap.xtooldevice.com
+.isatap.bkk1.xverstorage.com
 .isatap.xver.run
 .isatap.yandexcloud.net
 .isatap.storage.yandexcloud.net
@@ -63594,7 +63613,6 @@
 .isatap.enterprisecloud.nu
 .isatap.zite.so
 .isatap.zone.id
-.isatap.nett.to
 .isatap.zabc.net
 .isatap.zz.ac
 .isatap.zzo.kr
@@ -70609,6 +70627,7 @@
 .lb._dns-sd.edgekey-staging.net
 .lb._dns-sd.edgesuite.net
 .lb._dns-sd.edgesuite-staging.net
+.lb._dns-sd.onakuru.app
 .lb._dns-sd.barsy.ca
 .lb._dns-sd.compute.estate
 .lb._dns-sd.alces.network
@@ -71523,6 +71542,7 @@
 .lb._dns-sd.cdn.amba.host
 .lb._dns-sd.fn.amba.host
 .lb._dns-sd.go.amba.host
+.lb._dns-sd.withamp.app
 .lb._dns-sd.onamp.dev
 .lb._dns-sd.opentunnel.xyz
 .lb._dns-sd.antagonist.cloud
@@ -71760,6 +71780,7 @@
 .lb._dns-sd.otap.co
 .lb._dns-sd.co.ca
 .lb._dns-sd.co.com
+.lb._dns-sd.codara.cloud
 .lb._dns-sd.sch.ac
 .lb._dns-sd.dev.cv
 .lb._dns-sd.store.cv
@@ -72893,7 +72914,6 @@
 .lb._dns-sd.j.scaleforce.net
 .lb._dns-sd.sdscloud.pl
 .lb._dns-sd.unicloud.pl
-.lb._dns-sd.mircloud.ru
 .lb._dns-sd.enscaled.sg
 .lb._dns-sd.jele.site
 .lb._dns-sd.jelastic.team
@@ -72958,6 +72978,8 @@
 .lb._dns-sd.on-vapor.com
 .lb._dns-sd.eth.limo
 .lb._dns-sd.eth.link
+.lb._dns-sd.layerbase.tech
+.lb._dns-sd.app.layerbase.tech
 .lb._dns-sd.git-repos.de
 .lb._dns-sd.lcube-server.de
 .lb._dns-sd.svn-repos.de
@@ -73071,6 +73093,7 @@
 .lb._dns-sd.hra.health
 .lb._dns-sd.medusajs.app
 .lb._dns-sd.medusajs.site
+.lb._dns-sd.meetsurge.page
 .lb._dns-sd.miniserver.com
 .lb._dns-sd.memset.net
 .lb._dns-sd.messerli.app
@@ -73831,11 +73854,6 @@
 .lb._dns-sd.wz.io
 .lb._dns-sd.wz.org
 .lb._dns-sd.mo-siemens.io
-.lb._dns-sd.1kapp.com
-.lb._dns-sd.appchizi.com
-.lb._dns-sd.applinzi.com
-.lb._dns-sd.sinaapp.com
-.lb._dns-sd.vipsinaapp.com
 .lb._dns-sd.siteleaf.net
 .lb._dns-sd.skyscribe.site
 .lb._dns-sd.sliplane.app
@@ -73913,6 +73931,7 @@
 .lb._dns-sd.novecore.site
 .lb._dns-sd.staticrun.app
 .lb._dns-sd.statichost.page
+.lb._dns-sd.statikcms.app
 .lb._dns-sd.feedback.ac
 .lb._dns-sd.forms.ac
 .lb._dns-sd.assessments.cx
@@ -74063,6 +74082,7 @@
 .lb._dns-sd.rs.ba
 .lb._dns-sd.bielsko.pl
 .lb._dns-sd.unrent.page
+.lb._dns-sd.tun.unrent.page
 .lb._dns-sd.urown.cloud
 .lb._dns-sd.dnsupdate.info
 .lb._dns-sd.us.org
@@ -74109,6 +74129,7 @@
 .lb._dns-sd.cpanel.site
 .lb._dns-sd.wpsquared.site
 .lb._dns-sd.wadl.top
+.lb._dns-sd.kk5.uk
 .lb._dns-sd.wwxx.uk
 .lb._dns-sd.remotewd.com
 .lb._dns-sd.editor-canvas.weweb.app
@@ -74165,6 +74186,7 @@
 .lb._dns-sd.demon.nl
 .lb._dns-sd.xs4all.space
 .lb._dns-sd.xtooldevice.com
+.lb._dns-sd.bkk1.xverstorage.com
 .lb._dns-sd.xver.run
 .lb._dns-sd.yandexcloud.net
 .lb._dns-sd.storage.yandexcloud.net
@@ -74194,7 +74216,6 @@
 .lb._dns-sd.enterprisecloud.nu
 .lb._dns-sd.zite.so
 .lb._dns-sd.zone.id
-.lb._dns-sd.nett.to
 .lb._dns-sd.zabc.net
 .lb._dns-sd.zz.ac
 .lb._dns-sd.zzo.kr
@@ -81209,6 +81230,7 @@
 .wpad.edgekey-staging.net
 .wpad.edgesuite.net
 .wpad.edgesuite-staging.net
+.wpad.onakuru.app
 .wpad.barsy.ca
 .wpad.compute.estate
 .wpad.alces.network
@@ -82123,6 +82145,7 @@
 .wpad.cdn.amba.host
 .wpad.fn.amba.host
 .wpad.go.amba.host
+.wpad.withamp.app
 .wpad.onamp.dev
 .wpad.opentunnel.xyz
 .wpad.antagonist.cloud
@@ -82360,6 +82383,7 @@
 .wpad.otap.co
 .wpad.co.ca
 .wpad.co.com
+.wpad.codara.cloud
 .wpad.sch.ac
 .wpad.dev.cv
 .wpad.store.cv
@@ -83493,7 +83517,6 @@
 .wpad.j.scaleforce.net
 .wpad.sdscloud.pl
 .wpad.unicloud.pl
-.wpad.mircloud.ru
 .wpad.enscaled.sg
 .wpad.jele.site
 .wpad.jelastic.team
@@ -83558,6 +83581,8 @@
 .wpad.on-vapor.com
 .wpad.eth.limo
 .wpad.eth.link
+.wpad.layerbase.tech
+.wpad.app.layerbase.tech
 .wpad.git-repos.de
 .wpad.lcube-server.de
 .wpad.svn-repos.de
@@ -83671,6 +83696,7 @@
 .wpad.hra.health
 .wpad.medusajs.app
 .wpad.medusajs.site
+.wpad.meetsurge.page
 .wpad.miniserver.com
 .wpad.memset.net
 .wpad.messerli.app
@@ -84431,11 +84457,6 @@
 .wpad.wz.io
 .wpad.wz.org
 .wpad.mo-siemens.io
-.wpad.1kapp.com
-.wpad.appchizi.com
-.wpad.applinzi.com
-.wpad.sinaapp.com
-.wpad.vipsinaapp.com
 .wpad.siteleaf.net
 .wpad.skyscribe.site
 .wpad.sliplane.app
@@ -84513,6 +84534,7 @@
 .wpad.novecore.site
 .wpad.staticrun.app
 .wpad.statichost.page
+.wpad.statikcms.app
 .wpad.feedback.ac
 .wpad.forms.ac
 .wpad.assessments.cx
@@ -84663,6 +84685,7 @@
 .wpad.rs.ba
 .wpad.bielsko.pl
 .wpad.unrent.page
+.wpad.tun.unrent.page
 .wpad.urown.cloud
 .wpad.dnsupdate.info
 .wpad.us.org
@@ -84709,6 +84732,7 @@
 .wpad.cpanel.site
 .wpad.wpsquared.site
 .wpad.wadl.top
+.wpad.kk5.uk
 .wpad.wwxx.uk
 .wpad.remotewd.com
 .wpad.editor-canvas.weweb.app
@@ -84765,6 +84789,7 @@
 .wpad.demon.nl
 .wpad.xs4all.space
 .wpad.xtooldevice.com
+.wpad.bkk1.xverstorage.com
 .wpad.xver.run
 .wpad.yandexcloud.net
 .wpad.storage.yandexcloud.net
@@ -84794,7 +84819,6 @@
 .wpad.enterprisecloud.nu
 .wpad.zite.so
 .wpad.zone.id
-.wpad.nett.to
 .wpad.zabc.net
 .wpad.zz.ac
 .wpad.zzo.kr
@@ -91809,6 +91833,7 @@
 .wpad.tcp.edgekey-staging.net
 .wpad.tcp.edgesuite.net
 .wpad.tcp.edgesuite-staging.net
+.wpad.tcp.onakuru.app
 .wpad.tcp.barsy.ca
 .wpad.tcp.compute.estate
 .wpad.tcp.alces.network
@@ -92723,6 +92748,7 @@
 .wpad.tcp.cdn.amba.host
 .wpad.tcp.fn.amba.host
 .wpad.tcp.go.amba.host
+.wpad.tcp.withamp.app
 .wpad.tcp.onamp.dev
 .wpad.tcp.opentunnel.xyz
 .wpad.tcp.antagonist.cloud
@@ -92960,6 +92986,7 @@
 .wpad.tcp.otap.co
 .wpad.tcp.co.ca
 .wpad.tcp.co.com
+.wpad.tcp.codara.cloud
 .wpad.tcp.sch.ac
 .wpad.tcp.dev.cv
 .wpad.tcp.store.cv
@@ -94093,7 +94120,6 @@
 .wpad.tcp.j.scaleforce.net
 .wpad.tcp.sdscloud.pl
 .wpad.tcp.unicloud.pl
-.wpad.tcp.mircloud.ru
 .wpad.tcp.enscaled.sg
 .wpad.tcp.jele.site
 .wpad.tcp.jelastic.team
@@ -94158,6 +94184,8 @@
 .wpad.tcp.on-vapor.com
 .wpad.tcp.eth.limo
 .wpad.tcp.eth.link
+.wpad.tcp.layerbase.tech
+.wpad.tcp.app.layerbase.tech
 .wpad.tcp.git-repos.de
 .wpad.tcp.lcube-server.de
 .wpad.tcp.svn-repos.de
@@ -94271,6 +94299,7 @@
 .wpad.tcp.hra.health
 .wpad.tcp.medusajs.app
 .wpad.tcp.medusajs.site
+.wpad.tcp.meetsurge.page
 .wpad.tcp.miniserver.com
 .wpad.tcp.memset.net
 .wpad.tcp.messerli.app
@@ -95031,11 +95060,6 @@
 .wpad.tcp.wz.io
 .wpad.tcp.wz.org
 .wpad.tcp.mo-siemens.io
-.wpad.tcp.1kapp.com
-.wpad.tcp.appchizi.com
-.wpad.tcp.applinzi.com
-.wpad.tcp.sinaapp.com
-.wpad.tcp.vipsinaapp.com
 .wpad.tcp.siteleaf.net
 .wpad.tcp.skyscribe.site
 .wpad.tcp.sliplane.app
@@ -95113,6 +95137,7 @@
 .wpad.tcp.novecore.site
 .wpad.tcp.staticrun.app
 .wpad.tcp.statichost.page
+.wpad.tcp.statikcms.app
 .wpad.tcp.feedback.ac
 .wpad.tcp.forms.ac
 .wpad.tcp.assessments.cx
@@ -95263,6 +95288,7 @@
 .wpad.tcp.rs.ba
 .wpad.tcp.bielsko.pl
 .wpad.tcp.unrent.page
+.wpad.tcp.tun.unrent.page
 .wpad.tcp.urown.cloud
 .wpad.tcp.dnsupdate.info
 .wpad.tcp.us.org
@@ -95309,6 +95335,7 @@
 .wpad.tcp.cpanel.site
 .wpad.tcp.wpsquared.site
 .wpad.tcp.wadl.top
+.wpad.tcp.kk5.uk
 .wpad.tcp.wwxx.uk
 .wpad.tcp.remotewd.com
 .wpad.tcp.editor-canvas.weweb.app
@@ -95365,6 +95392,7 @@
 .wpad.tcp.demon.nl
 .wpad.tcp.xs4all.space
 .wpad.tcp.xtooldevice.com
+.wpad.tcp.bkk1.xverstorage.com
 .wpad.tcp.xver.run
 .wpad.tcp.yandexcloud.net
 .wpad.tcp.storage.yandexcloud.net
@@ -95394,7 +95422,6 @@
 .wpad.tcp.enterprisecloud.nu
 .wpad.tcp.zite.so
 .wpad.tcp.zone.id
-.wpad.tcp.nett.to
 .wpad.tcp.zabc.net
 .wpad.tcp.zz.ac
 .wpad.tcp.zzo.kr
