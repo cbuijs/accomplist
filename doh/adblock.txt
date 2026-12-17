@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Doh" AdBlock List (Top-N Version)
-! Version: 1797396375
+! Version: 1797482942
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/doh
 !
 ! WhiteList Domains:
@@ -69,7 +69,6 @@
 ||dns.momou.ch^
 ||doh.quickline.ch^
 ||dot.quickline.ch^
-||dns.simplylinux.ch^
 ||switch.ch^
 ||adguard.ruby.ci^
 ||dns.michelo.cl^
@@ -362,7 +361,6 @@
 ||adguard.zachitect.com^
 ||polisitogel.contractors^
 ||mabuktogel.creditcard^
-||atris.cyou^
 ||adguard.dantynes.cyou^
 ||dns.kukal.cz^
 ||odvr.nic.cz^
@@ -407,6 +405,7 @@
 ||dns.kernel-error.de^
 ||ag.marschi.de^
 ||masters-of-cloud.de^
+||adguard.meddy94.de^
 ||testguard.meexx.de^
 ||esel.stusta.mhn.de^
 ||muli.stusta.mhn.de^
@@ -799,6 +798,7 @@
 ||us-hil-w-p-1.nashkan.net^
 ||us-saj-w-f-1.nashkan.net^
 ||us-saj-w-p-1.nashkan.net^
+||dns.netvpn.net^
 ||kiri.nonexiste.net^
 ||dns.novg.net^
 ||dnscache0.ns71.net^
@@ -1145,7 +1145,6 @@
 ||dns.sb^
 ||doh.sb^
 ||dns.butterfly87.sbs^
-||myatris.sbs^
 ||dns.haka.se^
 ||resolver.sunet.se^
 ||dns.9999.sg^
@@ -1183,11 +1182,9 @@
 ||catchen121299.top^
 ||dns2.cbio.top^
 ||dns.chromeina.top^
-||droyd.top^
 ||blog.kimiblock.top^
 ||dns.lsho.top^
 ||najiakeji.top^
-||xholgm.top^
 ||agh.xinfeng16m.top^
 ||doh.funtopia.tv^
 ||emby.rasp.tv^
@@ -1264,7 +1261,6 @@
 ||adguard.kantinyoyok.xyz^
 ||dns.kerekes.xyz^
 ||ko-18948-tr.xyz^
-||kx-97795-tr.xyz^
 ||lukscasino-542-tr.xyz^
 ||dns.maolaohei.xyz^
 ||maqgie.xyz^
