@@ -10493,7 +10493,6 @@
 .autoconfig.voati.host
 .autoconfig.voorloper.cloud
 .autoconfig.vultrobjects.com
-.autoconfig.wafflecell.com
 .autoconfig.wal.app
 .autoconfig.wasmer.app
 .autoconfig.sm.run
@@ -21096,7 +21095,6 @@
 ._autodiscover.voati.host
 ._autodiscover.voorloper.cloud
 ._autodiscover.vultrobjects.com
-._autodiscover.wafflecell.com
 ._autodiscover.wal.app
 ._autodiscover.wasmer.app
 ._autodiscover.sm.run
@@ -31699,7 +31697,6 @@
 .autodiscover.voati.host
 .autodiscover.voorloper.cloud
 .autodiscover.vultrobjects.com
-.autodiscover.wafflecell.com
 .autodiscover.wal.app
 .autodiscover.wasmer.app
 .autodiscover.sm.run
@@ -42302,7 +42299,6 @@
 .b._dns-sd.voati.host
 .b._dns-sd.voorloper.cloud
 .b._dns-sd.vultrobjects.com
-.b._dns-sd.wafflecell.com
 .b._dns-sd.wal.app
 .b._dns-sd.wasmer.app
 .b._dns-sd.sm.run
@@ -52905,7 +52901,6 @@
 .db._dns-sd.voati.host
 .db._dns-sd.voorloper.cloud
 .db._dns-sd.vultrobjects.com
-.db._dns-sd.wafflecell.com
 .db._dns-sd.wal.app
 .db._dns-sd.wasmer.app
 .db._dns-sd.sm.run
@@ -63508,7 +63503,6 @@
 .isatap.voati.host
 .isatap.voorloper.cloud
 .isatap.vultrobjects.com
-.isatap.wafflecell.com
 .isatap.wal.app
 .isatap.wasmer.app
 .isatap.sm.run
@@ -74111,7 +74105,6 @@
 .lb._dns-sd.voati.host
 .lb._dns-sd.voorloper.cloud
 .lb._dns-sd.vultrobjects.com
-.lb._dns-sd.wafflecell.com
 .lb._dns-sd.wal.app
 .lb._dns-sd.wasmer.app
 .lb._dns-sd.sm.run
@@ -84714,7 +84707,6 @@
 .wpad.voati.host
 .wpad.voorloper.cloud
 .wpad.vultrobjects.com
-.wpad.wafflecell.com
 .wpad.wal.app
 .wpad.wasmer.app
 .wpad.sm.run
@@ -95317,7 +95309,6 @@
 .wpad.tcp.voati.host
 .wpad.tcp.voorloper.cloud
 .wpad.tcp.vultrobjects.com
-.wpad.tcp.wafflecell.com
 .wpad.tcp.wal.app
 .wpad.tcp.wasmer.app
 .wpad.tcp.sm.run
