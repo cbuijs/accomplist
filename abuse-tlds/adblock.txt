@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1797482681
+! Version: 1797569980
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -2076,6 +2076,8 @@
 @@||spiegel.work^
 ! Sub-domain "starlightnet.work" unblacklisted from domain "work"
 @@||starlightnet.work^
+! Sub-domain "wonby.work" unblacklisted from domain "work"
+@@||wonby.work^
 ! Sub-domain "betterme.world" unblacklisted from domain "world"
 @@||betterme.world^
 ! Sub-domain "bevisioneers.world" unblacklisted from domain "world"
