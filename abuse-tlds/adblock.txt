@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1797569980
+! Version: 1797657910
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -1862,6 +1862,8 @@
 @@||dx.trade^
 ! Sub-domain "kite.trade" unblacklisted from domain "trade"
 @@||kite.trade^
+! Sub-domain "ult.trade" unblacklisted from domain "trade"
+@@||ult.trade^
 ! Sub-domain "hoes.tube" unblacklisted from domain "tube"
 @@||hoes.tube^
 ! Sub-domain "neat.tube" unblacklisted from domain "tube"
