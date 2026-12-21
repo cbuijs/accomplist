@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Doh" AdBlock List (Top-N Version)
-! Version: 1797744331
+! Version: 1797827745
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/doh
 !
 ! WhiteList Domains:
@@ -70,6 +70,7 @@
 ||dns.momou.ch^
 ||doh.quickline.ch^
 ||dot.quickline.ch^
+||dns.simplylinux.ch^
 ||switch.ch^
 ||adguard.ruby.ci^
 ||dns.michelo.cl^
@@ -414,7 +415,6 @@
 ||morbitzer.de^
 ||dns.murgi.de^
 ||dns.nick-slowinski.de^
-||doh.niyawe.de^
 ||dns.peb-schmidt.de^
 ||fuchur.pentament.de^
 ||adguard.pggns.de^
