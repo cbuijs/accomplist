@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1797744019
+! Version: 1797827518
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -1042,10 +1042,14 @@
 @@||vlo.name^
 ! Sub-domain "bolt.new" unblacklisted from domain "new"
 @@||bolt.new^
+! Sub-domain "cal.new" unblacklisted from domain "new"
+@@||cal.new^
 ! Sub-domain "doc.new" unblacklisted from domain "new"
 @@||doc.new^
 ! Sub-domain "docs.new" unblacklisted from domain "new"
 @@||docs.new^
+! Sub-domain "document.new" unblacklisted from domain "new"
+@@||document.new^
 ! Sub-domain "drawing.new" unblacklisted from domain "new"
 @@||drawing.new^
 ! Sub-domain "drawings.new" unblacklisted from domain "new"
@@ -1056,10 +1060,16 @@
 @@||forms.new^
 ! Sub-domain "git.new" unblacklisted from domain "new"
 @@||git.new^
+! Sub-domain "keep.new" unblacklisted from domain "new"
+@@||keep.new^
 ! Sub-domain "lecture.new" unblacklisted from domain "new"
 @@||lecture.new^
+! Sub-domain "meeting.new" unblacklisted from domain "new"
+@@||meeting.new^
 ! Sub-domain "postgres.new" unblacklisted from domain "new"
 @@||postgres.new^
+! Sub-domain "presentation.new" unblacklisted from domain "new"
+@@||presentation.new^
 ! Sub-domain "sheet.new" unblacklisted from domain "new"
 @@||sheet.new^
 ! Sub-domain "sheets.new" unblacklisted from domain "new"
@@ -1072,6 +1082,8 @@
 @@||slide.new^
 ! Sub-domain "slides.new" unblacklisted from domain "new"
 @@||slides.new^
+! Sub-domain "spreadsheet.new" unblacklisted from domain "new"
+@@||spreadsheet.new^
 ! Sub-domain "vids.new" unblacklisted from domain "new"
 @@||vids.new^
 @@||google.com.ng^
@@ -1724,6 +1736,8 @@
 @@||starapps.studio^
 ! Sub-domain "tivio.studio" unblacklisted from domain "studio"
 @@||tivio.studio^
+! Sub-domain "uisato.studio" unblacklisted from domain "studio"
+@@||uisato.studio^
 ! Sub-domain "woodsea.studio" unblacklisted from domain "studio"
 @@||woodsea.studio^
 ! Sub-domain "zenn.studio" unblacklisted from domain "studio"
