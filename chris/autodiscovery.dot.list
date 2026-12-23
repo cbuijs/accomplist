@@ -7926,6 +7926,7 @@
 .autoconfig.go.amba.host
 .autoconfig.withamp.app
 .autoconfig.onamp.dev
+.autoconfig.amp.pr
 .autoconfig.opentunnel.xyz
 .autoconfig.antagonist.cloud
 .autoconfig.claude.app
@@ -8209,6 +8210,7 @@
 .autoconfig.feste-ip.net
 .autoconfig.knx-server.net
 .autoconfig.static-access.net
+.autoconfig.merka.space
 .autoconfig.craft.me
 .autoconfig.realm.cz
 .autoconfig.hosting.agentlab.run
@@ -8889,6 +8891,7 @@
 .autoconfig.xyz.ci
 .autoconfig.nl0.net
 .autoconfig.freemyip.com
+.autoconfig.tz.kg
 .autoconfig.freshasite.com
 .autoconfig.frusky.de
 .autoconfig.wien.funkfeuer.at
@@ -9147,6 +9150,7 @@
 .autoconfig.ltd.ng
 .autoconfig.ngo.ng
 .autoconfig.plc.ng
+.autoconfig.hostilo.page
 .autoconfig.hstgr.cloud
 .autoconfig.hostney.app
 .autoconfig.hostney.cloud
@@ -9228,6 +9232,12 @@
 .autoconfig.dweb.link
 .autoconfig.inbrowser.link
 .autoconfig.ipifony.net
+.autoconfig.preview.xmit.co
+.autoconfig.xmit.dev
+.autoconfig.madethis.site
+.autoconfig.srv.us
+.autoconfig.gh.srv.us
+.autoconfig.gl.srv.us
 .autoconfig.home64.de
 .autoconfig.ipv64.de
 .autoconfig.ipv64.net
@@ -9347,6 +9357,7 @@
 .autoconfig.kiloapps.io
 .autoconfig.kinghost.net
 .autoconfig.uni5.net
+.autoconfig.kleap.io
 .autoconfig.kliv.site
 .autoconfig.koobin.events
 .autoconfig.webthings.io
@@ -9471,6 +9482,7 @@
 .autoconfig.hb.cldmail.ru
 .autoconfig.mailerpage.io
 .autoconfig.subscribepage.io
+.autoconfig.onmajoriso.com
 .autoconfig.matlab.cloud
 .autoconfig.modelscape.com
 .autoconfig.mwcloudnonprod.com
@@ -9655,6 +9667,7 @@
 .autoconfig.yali.mythic-beasts.com
 .autoconfig.cust.retrosnub.co.uk
 .autoconfig.ui.nabu.casa
+.autoconfig.ndjp.net
 .autoconfig.nanou.page
 .autoconfig.kr.object.fin-ncloudstorage.com
 .autoconfig.s3-website.kr.object.fin-ncloudstorage.com
@@ -9901,9 +9914,11 @@
 .autoconfig.oaiusercontent.com
 .autoconfig.chatgpt.site
 .autoconfig.opencraft.hosting
+.autoconfig.co.cv
 .autoconfig.16-b.it
 .autoconfig.32-b.it
 .autoconfig.64-b.it
+.autoconfig.pride.moe
 .autoconfig.orsites.com
 .autoconfig.operaunite.com
 .autoconfig.customer-oci.com
@@ -9933,12 +9948,6 @@
 .autoconfig.pantheonsite.io
 .autoconfig.path.build
 .autoconfig.paywhirl.com
-.autoconfig.xmit.co
-.autoconfig.xmit.dev
-.autoconfig.madethis.site
-.autoconfig.srv.us
-.autoconfig.gh.srv.us
-.autoconfig.gl.srv.us
 .autoconfig.pdaspace.cz
 .autoconfig.mypep.link
 .autoconfig.pplx.app
@@ -10217,7 +10226,6 @@
 .autoconfig.gov.scot
 .autoconfig.service.gov.scot
 .autoconfig.mygov.scot
-.autoconfig.scrysec.com
 .autoconfig.client.scrypted.io
 .autoconfig.firewall-gateway.com
 .autoconfig.firewall-gateway.de
@@ -10254,6 +10262,7 @@
 .autoconfig.wz.io
 .autoconfig.wz.org
 .autoconfig.mo-siemens.io
+.autoconfig.simularbox.app
 .autoconfig.siteleaf.net
 .autoconfig.skyscribe.site
 .autoconfig.sliplane.app
@@ -10451,6 +10460,7 @@
 .autoconfig.lima-city.rocks
 .autoconfig.webspace.rocks
 .autoconfig.lima.zone
+.autoconfig.furry.biz
 .autoconfig.xwx.me
 .autoconfig.transurl.be
 .autoconfig.transurl.eu
@@ -18548,6 +18558,7 @@
 ._autodiscover.go.amba.host
 ._autodiscover.withamp.app
 ._autodiscover.onamp.dev
+._autodiscover.amp.pr
 ._autodiscover.opentunnel.xyz
 ._autodiscover.antagonist.cloud
 ._autodiscover.claude.app
@@ -18831,6 +18842,7 @@
 ._autodiscover.feste-ip.net
 ._autodiscover.knx-server.net
 ._autodiscover.static-access.net
+._autodiscover.merka.space
 ._autodiscover.craft.me
 ._autodiscover.realm.cz
 ._autodiscover.hosting.agentlab.run
@@ -19511,6 +19523,7 @@
 ._autodiscover.xyz.ci
 ._autodiscover.nl0.net
 ._autodiscover.freemyip.com
+._autodiscover.tz.kg
 ._autodiscover.freshasite.com
 ._autodiscover.frusky.de
 ._autodiscover.wien.funkfeuer.at
@@ -19769,6 +19782,7 @@
 ._autodiscover.ltd.ng
 ._autodiscover.ngo.ng
 ._autodiscover.plc.ng
+._autodiscover.hostilo.page
 ._autodiscover.hstgr.cloud
 ._autodiscover.hostney.app
 ._autodiscover.hostney.cloud
@@ -19850,6 +19864,12 @@
 ._autodiscover.dweb.link
 ._autodiscover.inbrowser.link
 ._autodiscover.ipifony.net
+._autodiscover.preview.xmit.co
+._autodiscover.xmit.dev
+._autodiscover.madethis.site
+._autodiscover.srv.us
+._autodiscover.gh.srv.us
+._autodiscover.gl.srv.us
 ._autodiscover.home64.de
 ._autodiscover.ipv64.de
 ._autodiscover.ipv64.net
@@ -19969,6 +19989,7 @@
 ._autodiscover.kiloapps.io
 ._autodiscover.kinghost.net
 ._autodiscover.uni5.net
+._autodiscover.kleap.io
 ._autodiscover.kliv.site
 ._autodiscover.koobin.events
 ._autodiscover.webthings.io
@@ -20093,6 +20114,7 @@
 ._autodiscover.hb.cldmail.ru
 ._autodiscover.mailerpage.io
 ._autodiscover.subscribepage.io
+._autodiscover.onmajoriso.com
 ._autodiscover.matlab.cloud
 ._autodiscover.modelscape.com
 ._autodiscover.mwcloudnonprod.com
@@ -20277,6 +20299,7 @@
 ._autodiscover.yali.mythic-beasts.com
 ._autodiscover.cust.retrosnub.co.uk
 ._autodiscover.ui.nabu.casa
+._autodiscover.ndjp.net
 ._autodiscover.nanou.page
 ._autodiscover.kr.object.fin-ncloudstorage.com
 ._autodiscover.s3-website.kr.object.fin-ncloudstorage.com
@@ -20523,9 +20546,11 @@
 ._autodiscover.oaiusercontent.com
 ._autodiscover.chatgpt.site
 ._autodiscover.opencraft.hosting
+._autodiscover.co.cv
 ._autodiscover.16-b.it
 ._autodiscover.32-b.it
 ._autodiscover.64-b.it
+._autodiscover.pride.moe
 ._autodiscover.orsites.com
 ._autodiscover.operaunite.com
 ._autodiscover.customer-oci.com
@@ -20555,12 +20580,6 @@
 ._autodiscover.pantheonsite.io
 ._autodiscover.path.build
 ._autodiscover.paywhirl.com
-._autodiscover.xmit.co
-._autodiscover.xmit.dev
-._autodiscover.madethis.site
-._autodiscover.srv.us
-._autodiscover.gh.srv.us
-._autodiscover.gl.srv.us
 ._autodiscover.pdaspace.cz
 ._autodiscover.mypep.link
 ._autodiscover.pplx.app
@@ -20839,7 +20858,6 @@
 ._autodiscover.gov.scot
 ._autodiscover.service.gov.scot
 ._autodiscover.mygov.scot
-._autodiscover.scrysec.com
 ._autodiscover.client.scrypted.io
 ._autodiscover.firewall-gateway.com
 ._autodiscover.firewall-gateway.de
@@ -20876,6 +20894,7 @@
 ._autodiscover.wz.io
 ._autodiscover.wz.org
 ._autodiscover.mo-siemens.io
+._autodiscover.simularbox.app
 ._autodiscover.siteleaf.net
 ._autodiscover.skyscribe.site
 ._autodiscover.sliplane.app
@@ -21073,6 +21092,7 @@
 ._autodiscover.lima-city.rocks
 ._autodiscover.webspace.rocks
 ._autodiscover.lima.zone
+._autodiscover.furry.biz
 ._autodiscover.xwx.me
 ._autodiscover.transurl.be
 ._autodiscover.transurl.eu
@@ -29170,6 +29190,7 @@
 .autodiscover.go.amba.host
 .autodiscover.withamp.app
 .autodiscover.onamp.dev
+.autodiscover.amp.pr
 .autodiscover.opentunnel.xyz
 .autodiscover.antagonist.cloud
 .autodiscover.claude.app
@@ -29453,6 +29474,7 @@
 .autodiscover.feste-ip.net
 .autodiscover.knx-server.net
 .autodiscover.static-access.net
+.autodiscover.merka.space
 .autodiscover.craft.me
 .autodiscover.realm.cz
 .autodiscover.hosting.agentlab.run
@@ -30133,6 +30155,7 @@
 .autodiscover.xyz.ci
 .autodiscover.nl0.net
 .autodiscover.freemyip.com
+.autodiscover.tz.kg
 .autodiscover.freshasite.com
 .autodiscover.frusky.de
 .autodiscover.wien.funkfeuer.at
@@ -30391,6 +30414,7 @@
 .autodiscover.ltd.ng
 .autodiscover.ngo.ng
 .autodiscover.plc.ng
+.autodiscover.hostilo.page
 .autodiscover.hstgr.cloud
 .autodiscover.hostney.app
 .autodiscover.hostney.cloud
@@ -30472,6 +30496,12 @@
 .autodiscover.dweb.link
 .autodiscover.inbrowser.link
 .autodiscover.ipifony.net
+.autodiscover.preview.xmit.co
+.autodiscover.xmit.dev
+.autodiscover.madethis.site
+.autodiscover.srv.us
+.autodiscover.gh.srv.us
+.autodiscover.gl.srv.us
 .autodiscover.home64.de
 .autodiscover.ipv64.de
 .autodiscover.ipv64.net
@@ -30591,6 +30621,7 @@
 .autodiscover.kiloapps.io
 .autodiscover.kinghost.net
 .autodiscover.uni5.net
+.autodiscover.kleap.io
 .autodiscover.kliv.site
 .autodiscover.koobin.events
 .autodiscover.webthings.io
@@ -30715,6 +30746,7 @@
 .autodiscover.hb.cldmail.ru
 .autodiscover.mailerpage.io
 .autodiscover.subscribepage.io
+.autodiscover.onmajoriso.com
 .autodiscover.matlab.cloud
 .autodiscover.modelscape.com
 .autodiscover.mwcloudnonprod.com
@@ -30899,6 +30931,7 @@
 .autodiscover.yali.mythic-beasts.com
 .autodiscover.cust.retrosnub.co.uk
 .autodiscover.ui.nabu.casa
+.autodiscover.ndjp.net
 .autodiscover.nanou.page
 .autodiscover.kr.object.fin-ncloudstorage.com
 .autodiscover.s3-website.kr.object.fin-ncloudstorage.com
@@ -31145,9 +31178,11 @@
 .autodiscover.oaiusercontent.com
 .autodiscover.chatgpt.site
 .autodiscover.opencraft.hosting
+.autodiscover.co.cv
 .autodiscover.16-b.it
 .autodiscover.32-b.it
 .autodiscover.64-b.it
+.autodiscover.pride.moe
 .autodiscover.orsites.com
 .autodiscover.operaunite.com
 .autodiscover.customer-oci.com
@@ -31177,12 +31212,6 @@
 .autodiscover.pantheonsite.io
 .autodiscover.path.build
 .autodiscover.paywhirl.com
-.autodiscover.xmit.co
-.autodiscover.xmit.dev
-.autodiscover.madethis.site
-.autodiscover.srv.us
-.autodiscover.gh.srv.us
-.autodiscover.gl.srv.us
 .autodiscover.pdaspace.cz
 .autodiscover.mypep.link
 .autodiscover.pplx.app
@@ -31461,7 +31490,6 @@
 .autodiscover.gov.scot
 .autodiscover.service.gov.scot
 .autodiscover.mygov.scot
-.autodiscover.scrysec.com
 .autodiscover.client.scrypted.io
 .autodiscover.firewall-gateway.com
 .autodiscover.firewall-gateway.de
@@ -31498,6 +31526,7 @@
 .autodiscover.wz.io
 .autodiscover.wz.org
 .autodiscover.mo-siemens.io
+.autodiscover.simularbox.app
 .autodiscover.siteleaf.net
 .autodiscover.skyscribe.site
 .autodiscover.sliplane.app
@@ -31695,6 +31724,7 @@
 .autodiscover.lima-city.rocks
 .autodiscover.webspace.rocks
 .autodiscover.lima.zone
+.autodiscover.furry.biz
 .autodiscover.xwx.me
 .autodiscover.transurl.be
 .autodiscover.transurl.eu
@@ -39792,6 +39822,7 @@
 .b._dns-sd.go.amba.host
 .b._dns-sd.withamp.app
 .b._dns-sd.onamp.dev
+.b._dns-sd.amp.pr
 .b._dns-sd.opentunnel.xyz
 .b._dns-sd.antagonist.cloud
 .b._dns-sd.claude.app
@@ -40075,6 +40106,7 @@
 .b._dns-sd.feste-ip.net
 .b._dns-sd.knx-server.net
 .b._dns-sd.static-access.net
+.b._dns-sd.merka.space
 .b._dns-sd.craft.me
 .b._dns-sd.realm.cz
 .b._dns-sd.hosting.agentlab.run
@@ -40755,6 +40787,7 @@
 .b._dns-sd.xyz.ci
 .b._dns-sd.nl0.net
 .b._dns-sd.freemyip.com
+.b._dns-sd.tz.kg
 .b._dns-sd.freshasite.com
 .b._dns-sd.frusky.de
 .b._dns-sd.wien.funkfeuer.at
@@ -41013,6 +41046,7 @@
 .b._dns-sd.ltd.ng
 .b._dns-sd.ngo.ng
 .b._dns-sd.plc.ng
+.b._dns-sd.hostilo.page
 .b._dns-sd.hstgr.cloud
 .b._dns-sd.hostney.app
 .b._dns-sd.hostney.cloud
@@ -41094,6 +41128,12 @@
 .b._dns-sd.dweb.link
 .b._dns-sd.inbrowser.link
 .b._dns-sd.ipifony.net
+.b._dns-sd.preview.xmit.co
+.b._dns-sd.xmit.dev
+.b._dns-sd.madethis.site
+.b._dns-sd.srv.us
+.b._dns-sd.gh.srv.us
+.b._dns-sd.gl.srv.us
 .b._dns-sd.home64.de
 .b._dns-sd.ipv64.de
 .b._dns-sd.ipv64.net
@@ -41213,6 +41253,7 @@
 .b._dns-sd.kiloapps.io
 .b._dns-sd.kinghost.net
 .b._dns-sd.uni5.net
+.b._dns-sd.kleap.io
 .b._dns-sd.kliv.site
 .b._dns-sd.koobin.events
 .b._dns-sd.webthings.io
@@ -41337,6 +41378,7 @@
 .b._dns-sd.hb.cldmail.ru
 .b._dns-sd.mailerpage.io
 .b._dns-sd.subscribepage.io
+.b._dns-sd.onmajoriso.com
 .b._dns-sd.matlab.cloud
 .b._dns-sd.modelscape.com
 .b._dns-sd.mwcloudnonprod.com
@@ -41521,6 +41563,7 @@
 .b._dns-sd.yali.mythic-beasts.com
 .b._dns-sd.cust.retrosnub.co.uk
 .b._dns-sd.ui.nabu.casa
+.b._dns-sd.ndjp.net
 .b._dns-sd.nanou.page
 .b._dns-sd.kr.object.fin-ncloudstorage.com
 .b._dns-sd.s3-website.kr.object.fin-ncloudstorage.com
@@ -41767,9 +41810,11 @@
 .b._dns-sd.oaiusercontent.com
 .b._dns-sd.chatgpt.site
 .b._dns-sd.opencraft.hosting
+.b._dns-sd.co.cv
 .b._dns-sd.16-b.it
 .b._dns-sd.32-b.it
 .b._dns-sd.64-b.it
+.b._dns-sd.pride.moe
 .b._dns-sd.orsites.com
 .b._dns-sd.operaunite.com
 .b._dns-sd.customer-oci.com
@@ -41799,12 +41844,6 @@
 .b._dns-sd.pantheonsite.io
 .b._dns-sd.path.build
 .b._dns-sd.paywhirl.com
-.b._dns-sd.xmit.co
-.b._dns-sd.xmit.dev
-.b._dns-sd.madethis.site
-.b._dns-sd.srv.us
-.b._dns-sd.gh.srv.us
-.b._dns-sd.gl.srv.us
 .b._dns-sd.pdaspace.cz
 .b._dns-sd.mypep.link
 .b._dns-sd.pplx.app
@@ -42083,7 +42122,6 @@
 .b._dns-sd.gov.scot
 .b._dns-sd.service.gov.scot
 .b._dns-sd.mygov.scot
-.b._dns-sd.scrysec.com
 .b._dns-sd.client.scrypted.io
 .b._dns-sd.firewall-gateway.com
 .b._dns-sd.firewall-gateway.de
@@ -42120,6 +42158,7 @@
 .b._dns-sd.wz.io
 .b._dns-sd.wz.org
 .b._dns-sd.mo-siemens.io
+.b._dns-sd.simularbox.app
 .b._dns-sd.siteleaf.net
 .b._dns-sd.skyscribe.site
 .b._dns-sd.sliplane.app
@@ -42317,6 +42356,7 @@
 .b._dns-sd.lima-city.rocks
 .b._dns-sd.webspace.rocks
 .b._dns-sd.lima.zone
+.b._dns-sd.furry.biz
 .b._dns-sd.xwx.me
 .b._dns-sd.transurl.be
 .b._dns-sd.transurl.eu
@@ -50414,6 +50454,7 @@
 .db._dns-sd.go.amba.host
 .db._dns-sd.withamp.app
 .db._dns-sd.onamp.dev
+.db._dns-sd.amp.pr
 .db._dns-sd.opentunnel.xyz
 .db._dns-sd.antagonist.cloud
 .db._dns-sd.claude.app
@@ -50697,6 +50738,7 @@
 .db._dns-sd.feste-ip.net
 .db._dns-sd.knx-server.net
 .db._dns-sd.static-access.net
+.db._dns-sd.merka.space
 .db._dns-sd.craft.me
 .db._dns-sd.realm.cz
 .db._dns-sd.hosting.agentlab.run
@@ -51377,6 +51419,7 @@
 .db._dns-sd.xyz.ci
 .db._dns-sd.nl0.net
 .db._dns-sd.freemyip.com
+.db._dns-sd.tz.kg
 .db._dns-sd.freshasite.com
 .db._dns-sd.frusky.de
 .db._dns-sd.wien.funkfeuer.at
@@ -51635,6 +51678,7 @@
 .db._dns-sd.ltd.ng
 .db._dns-sd.ngo.ng
 .db._dns-sd.plc.ng
+.db._dns-sd.hostilo.page
 .db._dns-sd.hstgr.cloud
 .db._dns-sd.hostney.app
 .db._dns-sd.hostney.cloud
@@ -51716,6 +51760,12 @@
 .db._dns-sd.dweb.link
 .db._dns-sd.inbrowser.link
 .db._dns-sd.ipifony.net
+.db._dns-sd.preview.xmit.co
+.db._dns-sd.xmit.dev
+.db._dns-sd.madethis.site
+.db._dns-sd.srv.us
+.db._dns-sd.gh.srv.us
+.db._dns-sd.gl.srv.us
 .db._dns-sd.home64.de
 .db._dns-sd.ipv64.de
 .db._dns-sd.ipv64.net
@@ -51835,6 +51885,7 @@
 .db._dns-sd.kiloapps.io
 .db._dns-sd.kinghost.net
 .db._dns-sd.uni5.net
+.db._dns-sd.kleap.io
 .db._dns-sd.kliv.site
 .db._dns-sd.koobin.events
 .db._dns-sd.webthings.io
@@ -51959,6 +52010,7 @@
 .db._dns-sd.hb.cldmail.ru
 .db._dns-sd.mailerpage.io
 .db._dns-sd.subscribepage.io
+.db._dns-sd.onmajoriso.com
 .db._dns-sd.matlab.cloud
 .db._dns-sd.modelscape.com
 .db._dns-sd.mwcloudnonprod.com
@@ -52143,6 +52195,7 @@
 .db._dns-sd.yali.mythic-beasts.com
 .db._dns-sd.cust.retrosnub.co.uk
 .db._dns-sd.ui.nabu.casa
+.db._dns-sd.ndjp.net
 .db._dns-sd.nanou.page
 .db._dns-sd.kr.object.fin-ncloudstorage.com
 .db._dns-sd.s3-website.kr.object.fin-ncloudstorage.com
@@ -52389,9 +52442,11 @@
 .db._dns-sd.oaiusercontent.com
 .db._dns-sd.chatgpt.site
 .db._dns-sd.opencraft.hosting
+.db._dns-sd.co.cv
 .db._dns-sd.16-b.it
 .db._dns-sd.32-b.it
 .db._dns-sd.64-b.it
+.db._dns-sd.pride.moe
 .db._dns-sd.orsites.com
 .db._dns-sd.operaunite.com
 .db._dns-sd.customer-oci.com
@@ -52421,12 +52476,6 @@
 .db._dns-sd.pantheonsite.io
 .db._dns-sd.path.build
 .db._dns-sd.paywhirl.com
-.db._dns-sd.xmit.co
-.db._dns-sd.xmit.dev
-.db._dns-sd.madethis.site
-.db._dns-sd.srv.us
-.db._dns-sd.gh.srv.us
-.db._dns-sd.gl.srv.us
 .db._dns-sd.pdaspace.cz
 .db._dns-sd.mypep.link
 .db._dns-sd.pplx.app
@@ -52705,7 +52754,6 @@
 .db._dns-sd.gov.scot
 .db._dns-sd.service.gov.scot
 .db._dns-sd.mygov.scot
-.db._dns-sd.scrysec.com
 .db._dns-sd.client.scrypted.io
 .db._dns-sd.firewall-gateway.com
 .db._dns-sd.firewall-gateway.de
@@ -52742,6 +52790,7 @@
 .db._dns-sd.wz.io
 .db._dns-sd.wz.org
 .db._dns-sd.mo-siemens.io
+.db._dns-sd.simularbox.app
 .db._dns-sd.siteleaf.net
 .db._dns-sd.skyscribe.site
 .db._dns-sd.sliplane.app
@@ -52939,6 +52988,7 @@
 .db._dns-sd.lima-city.rocks
 .db._dns-sd.webspace.rocks
 .db._dns-sd.lima.zone
+.db._dns-sd.furry.biz
 .db._dns-sd.xwx.me
 .db._dns-sd.transurl.be
 .db._dns-sd.transurl.eu
@@ -61036,6 +61086,7 @@
 .isatap.go.amba.host
 .isatap.withamp.app
 .isatap.onamp.dev
+.isatap.amp.pr
 .isatap.opentunnel.xyz
 .isatap.antagonist.cloud
 .isatap.claude.app
@@ -61319,6 +61370,7 @@
 .isatap.feste-ip.net
 .isatap.knx-server.net
 .isatap.static-access.net
+.isatap.merka.space
 .isatap.craft.me
 .isatap.realm.cz
 .isatap.hosting.agentlab.run
@@ -61999,6 +62051,7 @@
 .isatap.xyz.ci
 .isatap.nl0.net
 .isatap.freemyip.com
+.isatap.tz.kg
 .isatap.freshasite.com
 .isatap.frusky.de
 .isatap.wien.funkfeuer.at
@@ -62257,6 +62310,7 @@
 .isatap.ltd.ng
 .isatap.ngo.ng
 .isatap.plc.ng
+.isatap.hostilo.page
 .isatap.hstgr.cloud
 .isatap.hostney.app
 .isatap.hostney.cloud
@@ -62338,6 +62392,12 @@
 .isatap.dweb.link
 .isatap.inbrowser.link
 .isatap.ipifony.net
+.isatap.preview.xmit.co
+.isatap.xmit.dev
+.isatap.madethis.site
+.isatap.srv.us
+.isatap.gh.srv.us
+.isatap.gl.srv.us
 .isatap.home64.de
 .isatap.ipv64.de
 .isatap.ipv64.net
@@ -62457,6 +62517,7 @@
 .isatap.kiloapps.io
 .isatap.kinghost.net
 .isatap.uni5.net
+.isatap.kleap.io
 .isatap.kliv.site
 .isatap.koobin.events
 .isatap.webthings.io
@@ -62581,6 +62642,7 @@
 .isatap.hb.cldmail.ru
 .isatap.mailerpage.io
 .isatap.subscribepage.io
+.isatap.onmajoriso.com
 .isatap.matlab.cloud
 .isatap.modelscape.com
 .isatap.mwcloudnonprod.com
@@ -62765,6 +62827,7 @@
 .isatap.yali.mythic-beasts.com
 .isatap.cust.retrosnub.co.uk
 .isatap.ui.nabu.casa
+.isatap.ndjp.net
 .isatap.nanou.page
 .isatap.kr.object.fin-ncloudstorage.com
 .isatap.s3-website.kr.object.fin-ncloudstorage.com
@@ -63011,9 +63074,11 @@
 .isatap.oaiusercontent.com
 .isatap.chatgpt.site
 .isatap.opencraft.hosting
+.isatap.co.cv
 .isatap.16-b.it
 .isatap.32-b.it
 .isatap.64-b.it
+.isatap.pride.moe
 .isatap.orsites.com
 .isatap.operaunite.com
 .isatap.customer-oci.com
@@ -63043,12 +63108,6 @@
 .isatap.pantheonsite.io
 .isatap.path.build
 .isatap.paywhirl.com
-.isatap.xmit.co
-.isatap.xmit.dev
-.isatap.madethis.site
-.isatap.srv.us
-.isatap.gh.srv.us
-.isatap.gl.srv.us
 .isatap.pdaspace.cz
 .isatap.mypep.link
 .isatap.pplx.app
@@ -63327,7 +63386,6 @@
 .isatap.gov.scot
 .isatap.service.gov.scot
 .isatap.mygov.scot
-.isatap.scrysec.com
 .isatap.client.scrypted.io
 .isatap.firewall-gateway.com
 .isatap.firewall-gateway.de
@@ -63364,6 +63422,7 @@
 .isatap.wz.io
 .isatap.wz.org
 .isatap.mo-siemens.io
+.isatap.simularbox.app
 .isatap.siteleaf.net
 .isatap.skyscribe.site
 .isatap.sliplane.app
@@ -63561,6 +63620,7 @@
 .isatap.lima-city.rocks
 .isatap.webspace.rocks
 .isatap.lima.zone
+.isatap.furry.biz
 .isatap.xwx.me
 .isatap.transurl.be
 .isatap.transurl.eu
@@ -71658,6 +71718,7 @@
 .lb._dns-sd.go.amba.host
 .lb._dns-sd.withamp.app
 .lb._dns-sd.onamp.dev
+.lb._dns-sd.amp.pr
 .lb._dns-sd.opentunnel.xyz
 .lb._dns-sd.antagonist.cloud
 .lb._dns-sd.claude.app
@@ -71941,6 +72002,7 @@
 .lb._dns-sd.feste-ip.net
 .lb._dns-sd.knx-server.net
 .lb._dns-sd.static-access.net
+.lb._dns-sd.merka.space
 .lb._dns-sd.craft.me
 .lb._dns-sd.realm.cz
 .lb._dns-sd.hosting.agentlab.run
@@ -72621,6 +72683,7 @@
 .lb._dns-sd.xyz.ci
 .lb._dns-sd.nl0.net
 .lb._dns-sd.freemyip.com
+.lb._dns-sd.tz.kg
 .lb._dns-sd.freshasite.com
 .lb._dns-sd.frusky.de
 .lb._dns-sd.wien.funkfeuer.at
@@ -72879,6 +72942,7 @@
 .lb._dns-sd.ltd.ng
 .lb._dns-sd.ngo.ng
 .lb._dns-sd.plc.ng
+.lb._dns-sd.hostilo.page
 .lb._dns-sd.hstgr.cloud
 .lb._dns-sd.hostney.app
 .lb._dns-sd.hostney.cloud
@@ -72960,6 +73024,12 @@
 .lb._dns-sd.dweb.link
 .lb._dns-sd.inbrowser.link
 .lb._dns-sd.ipifony.net
+.lb._dns-sd.preview.xmit.co
+.lb._dns-sd.xmit.dev
+.lb._dns-sd.madethis.site
+.lb._dns-sd.srv.us
+.lb._dns-sd.gh.srv.us
+.lb._dns-sd.gl.srv.us
 .lb._dns-sd.home64.de
 .lb._dns-sd.ipv64.de
 .lb._dns-sd.ipv64.net
@@ -73079,6 +73149,7 @@
 .lb._dns-sd.kiloapps.io
 .lb._dns-sd.kinghost.net
 .lb._dns-sd.uni5.net
+.lb._dns-sd.kleap.io
 .lb._dns-sd.kliv.site
 .lb._dns-sd.koobin.events
 .lb._dns-sd.webthings.io
@@ -73203,6 +73274,7 @@
 .lb._dns-sd.hb.cldmail.ru
 .lb._dns-sd.mailerpage.io
 .lb._dns-sd.subscribepage.io
+.lb._dns-sd.onmajoriso.com
 .lb._dns-sd.matlab.cloud
 .lb._dns-sd.modelscape.com
 .lb._dns-sd.mwcloudnonprod.com
@@ -73387,6 +73459,7 @@
 .lb._dns-sd.yali.mythic-beasts.com
 .lb._dns-sd.cust.retrosnub.co.uk
 .lb._dns-sd.ui.nabu.casa
+.lb._dns-sd.ndjp.net
 .lb._dns-sd.nanou.page
 .lb._dns-sd.kr.object.fin-ncloudstorage.com
 .lb._dns-sd.s3-website.kr.object.fin-ncloudstorage.com
@@ -73633,9 +73706,11 @@
 .lb._dns-sd.oaiusercontent.com
 .lb._dns-sd.chatgpt.site
 .lb._dns-sd.opencraft.hosting
+.lb._dns-sd.co.cv
 .lb._dns-sd.16-b.it
 .lb._dns-sd.32-b.it
 .lb._dns-sd.64-b.it
+.lb._dns-sd.pride.moe
 .lb._dns-sd.orsites.com
 .lb._dns-sd.operaunite.com
 .lb._dns-sd.customer-oci.com
@@ -73665,12 +73740,6 @@
 .lb._dns-sd.pantheonsite.io
 .lb._dns-sd.path.build
 .lb._dns-sd.paywhirl.com
-.lb._dns-sd.xmit.co
-.lb._dns-sd.xmit.dev
-.lb._dns-sd.madethis.site
-.lb._dns-sd.srv.us
-.lb._dns-sd.gh.srv.us
-.lb._dns-sd.gl.srv.us
 .lb._dns-sd.pdaspace.cz
 .lb._dns-sd.mypep.link
 .lb._dns-sd.pplx.app
@@ -73949,7 +74018,6 @@
 .lb._dns-sd.gov.scot
 .lb._dns-sd.service.gov.scot
 .lb._dns-sd.mygov.scot
-.lb._dns-sd.scrysec.com
 .lb._dns-sd.client.scrypted.io
 .lb._dns-sd.firewall-gateway.com
 .lb._dns-sd.firewall-gateway.de
@@ -73986,6 +74054,7 @@
 .lb._dns-sd.wz.io
 .lb._dns-sd.wz.org
 .lb._dns-sd.mo-siemens.io
+.lb._dns-sd.simularbox.app
 .lb._dns-sd.siteleaf.net
 .lb._dns-sd.skyscribe.site
 .lb._dns-sd.sliplane.app
@@ -74183,6 +74252,7 @@
 .lb._dns-sd.lima-city.rocks
 .lb._dns-sd.webspace.rocks
 .lb._dns-sd.lima.zone
+.lb._dns-sd.furry.biz
 .lb._dns-sd.xwx.me
 .lb._dns-sd.transurl.be
 .lb._dns-sd.transurl.eu
@@ -82280,6 +82350,7 @@
 .wpad.go.amba.host
 .wpad.withamp.app
 .wpad.onamp.dev
+.wpad.amp.pr
 .wpad.opentunnel.xyz
 .wpad.antagonist.cloud
 .wpad.claude.app
@@ -82563,6 +82634,7 @@
 .wpad.feste-ip.net
 .wpad.knx-server.net
 .wpad.static-access.net
+.wpad.merka.space
 .wpad.craft.me
 .wpad.realm.cz
 .wpad.hosting.agentlab.run
@@ -83243,6 +83315,7 @@
 .wpad.xyz.ci
 .wpad.nl0.net
 .wpad.freemyip.com
+.wpad.tz.kg
 .wpad.freshasite.com
 .wpad.frusky.de
 .wpad.wien.funkfeuer.at
@@ -83501,6 +83574,7 @@
 .wpad.ltd.ng
 .wpad.ngo.ng
 .wpad.plc.ng
+.wpad.hostilo.page
 .wpad.hstgr.cloud
 .wpad.hostney.app
 .wpad.hostney.cloud
@@ -83582,6 +83656,12 @@
 .wpad.dweb.link
 .wpad.inbrowser.link
 .wpad.ipifony.net
+.wpad.preview.xmit.co
+.wpad.xmit.dev
+.wpad.madethis.site
+.wpad.srv.us
+.wpad.gh.srv.us
+.wpad.gl.srv.us
 .wpad.home64.de
 .wpad.ipv64.de
 .wpad.ipv64.net
@@ -83701,6 +83781,7 @@
 .wpad.kiloapps.io
 .wpad.kinghost.net
 .wpad.uni5.net
+.wpad.kleap.io
 .wpad.kliv.site
 .wpad.koobin.events
 .wpad.webthings.io
@@ -83825,6 +83906,7 @@
 .wpad.hb.cldmail.ru
 .wpad.mailerpage.io
 .wpad.subscribepage.io
+.wpad.onmajoriso.com
 .wpad.matlab.cloud
 .wpad.modelscape.com
 .wpad.mwcloudnonprod.com
@@ -84009,6 +84091,7 @@
 .wpad.yali.mythic-beasts.com
 .wpad.cust.retrosnub.co.uk
 .wpad.ui.nabu.casa
+.wpad.ndjp.net
 .wpad.nanou.page
 .wpad.kr.object.fin-ncloudstorage.com
 .wpad.s3-website.kr.object.fin-ncloudstorage.com
@@ -84255,9 +84338,11 @@
 .wpad.oaiusercontent.com
 .wpad.chatgpt.site
 .wpad.opencraft.hosting
+.wpad.co.cv
 .wpad.16-b.it
 .wpad.32-b.it
 .wpad.64-b.it
+.wpad.pride.moe
 .wpad.orsites.com
 .wpad.operaunite.com
 .wpad.customer-oci.com
@@ -84287,12 +84372,6 @@
 .wpad.pantheonsite.io
 .wpad.path.build
 .wpad.paywhirl.com
-.wpad.xmit.co
-.wpad.xmit.dev
-.wpad.madethis.site
-.wpad.srv.us
-.wpad.gh.srv.us
-.wpad.gl.srv.us
 .wpad.pdaspace.cz
 .wpad.mypep.link
 .wpad.pplx.app
@@ -84571,7 +84650,6 @@
 .wpad.gov.scot
 .wpad.service.gov.scot
 .wpad.mygov.scot
-.wpad.scrysec.com
 .wpad.client.scrypted.io
 .wpad.firewall-gateway.com
 .wpad.firewall-gateway.de
@@ -84608,6 +84686,7 @@
 .wpad.wz.io
 .wpad.wz.org
 .wpad.mo-siemens.io
+.wpad.simularbox.app
 .wpad.siteleaf.net
 .wpad.skyscribe.site
 .wpad.sliplane.app
@@ -84805,6 +84884,7 @@
 .wpad.lima-city.rocks
 .wpad.webspace.rocks
 .wpad.lima.zone
+.wpad.furry.biz
 .wpad.xwx.me
 .wpad.transurl.be
 .wpad.transurl.eu
@@ -92902,6 +92982,7 @@
 .wpad.tcp.go.amba.host
 .wpad.tcp.withamp.app
 .wpad.tcp.onamp.dev
+.wpad.tcp.amp.pr
 .wpad.tcp.opentunnel.xyz
 .wpad.tcp.antagonist.cloud
 .wpad.tcp.claude.app
@@ -93185,6 +93266,7 @@
 .wpad.tcp.feste-ip.net
 .wpad.tcp.knx-server.net
 .wpad.tcp.static-access.net
+.wpad.tcp.merka.space
 .wpad.tcp.craft.me
 .wpad.tcp.realm.cz
 .wpad.tcp.hosting.agentlab.run
@@ -93865,6 +93947,7 @@
 .wpad.tcp.xyz.ci
 .wpad.tcp.nl0.net
 .wpad.tcp.freemyip.com
+.wpad.tcp.tz.kg
 .wpad.tcp.freshasite.com
 .wpad.tcp.frusky.de
 .wpad.tcp.wien.funkfeuer.at
@@ -94123,6 +94206,7 @@
 .wpad.tcp.ltd.ng
 .wpad.tcp.ngo.ng
 .wpad.tcp.plc.ng
+.wpad.tcp.hostilo.page
 .wpad.tcp.hstgr.cloud
 .wpad.tcp.hostney.app
 .wpad.tcp.hostney.cloud
@@ -94204,6 +94288,12 @@
 .wpad.tcp.dweb.link
 .wpad.tcp.inbrowser.link
 .wpad.tcp.ipifony.net
+.wpad.tcp.preview.xmit.co
+.wpad.tcp.xmit.dev
+.wpad.tcp.madethis.site
+.wpad.tcp.srv.us
+.wpad.tcp.gh.srv.us
+.wpad.tcp.gl.srv.us
 .wpad.tcp.home64.de
 .wpad.tcp.ipv64.de
 .wpad.tcp.ipv64.net
@@ -94323,6 +94413,7 @@
 .wpad.tcp.kiloapps.io
 .wpad.tcp.kinghost.net
 .wpad.tcp.uni5.net
+.wpad.tcp.kleap.io
 .wpad.tcp.kliv.site
 .wpad.tcp.koobin.events
 .wpad.tcp.webthings.io
@@ -94447,6 +94538,7 @@
 .wpad.tcp.hb.cldmail.ru
 .wpad.tcp.mailerpage.io
 .wpad.tcp.subscribepage.io
+.wpad.tcp.onmajoriso.com
 .wpad.tcp.matlab.cloud
 .wpad.tcp.modelscape.com
 .wpad.tcp.mwcloudnonprod.com
@@ -94631,6 +94723,7 @@
 .wpad.tcp.yali.mythic-beasts.com
 .wpad.tcp.cust.retrosnub.co.uk
 .wpad.tcp.ui.nabu.casa
+.wpad.tcp.ndjp.net
 .wpad.tcp.nanou.page
 .wpad.tcp.kr.object.fin-ncloudstorage.com
 .wpad.tcp.s3-website.kr.object.fin-ncloudstorage.com
@@ -94877,9 +94970,11 @@
 .wpad.tcp.oaiusercontent.com
 .wpad.tcp.chatgpt.site
 .wpad.tcp.opencraft.hosting
+.wpad.tcp.co.cv
 .wpad.tcp.16-b.it
 .wpad.tcp.32-b.it
 .wpad.tcp.64-b.it
+.wpad.tcp.pride.moe
 .wpad.tcp.orsites.com
 .wpad.tcp.operaunite.com
 .wpad.tcp.customer-oci.com
@@ -94909,12 +95004,6 @@
 .wpad.tcp.pantheonsite.io
 .wpad.tcp.path.build
 .wpad.tcp.paywhirl.com
-.wpad.tcp.xmit.co
-.wpad.tcp.xmit.dev
-.wpad.tcp.madethis.site
-.wpad.tcp.srv.us
-.wpad.tcp.gh.srv.us
-.wpad.tcp.gl.srv.us
 .wpad.tcp.pdaspace.cz
 .wpad.tcp.mypep.link
 .wpad.tcp.pplx.app
@@ -95193,7 +95282,6 @@
 .wpad.tcp.gov.scot
 .wpad.tcp.service.gov.scot
 .wpad.tcp.mygov.scot
-.wpad.tcp.scrysec.com
 .wpad.tcp.client.scrypted.io
 .wpad.tcp.firewall-gateway.com
 .wpad.tcp.firewall-gateway.de
@@ -95230,6 +95318,7 @@
 .wpad.tcp.wz.io
 .wpad.tcp.wz.org
 .wpad.tcp.mo-siemens.io
+.wpad.tcp.simularbox.app
 .wpad.tcp.siteleaf.net
 .wpad.tcp.skyscribe.site
 .wpad.tcp.sliplane.app
@@ -95427,6 +95516,7 @@
 .wpad.tcp.lima-city.rocks
 .wpad.tcp.webspace.rocks
 .wpad.tcp.lima.zone
+.wpad.tcp.furry.biz
 .wpad.tcp.xwx.me
 .wpad.tcp.transurl.be
 .wpad.tcp.transurl.eu
