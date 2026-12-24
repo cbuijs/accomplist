@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1798001534
+! Version: 1798087664
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -248,6 +248,8 @@
 @@||itead.cc^
 ! Sub-domain "kktix.cc" unblacklisted from domain "cc"
 @@||kktix.cc^
+! Sub-domain "libreops.cc" unblacklisted from domain "cc"
+@@||libreops.cc^
 ! Sub-domain "libstc.cc" unblacklisted from domain "cc"
 @@||libstc.cc^
 ! Sub-domain "lilygo.cc" unblacklisted from domain "cc"
@@ -910,6 +912,8 @@
 @@||weblog.lol^
 ! Sub-domain "wpp.lol" unblacklisted from domain "lol"
 @@||wpp.lol^
+! Sub-domain "zagreb.lol" unblacklisted from domain "lol"
+@@||zagreb.lol^
 ! Sub-domain "football.london" unblacklisted from domain "london"
 @@||football.london^
 ! Sub-domain "digitalize.ltd" unblacklisted from domain "ltd"
@@ -1382,6 +1386,8 @@
 @@||appchance.shop^
 ! Sub-domain "axisms.shop" unblacklisted from domain "shop"
 @@||axisms.shop^
+! Sub-domain "base.shop" unblacklisted from domain "shop"
+@@||base.shop^
 ! Sub-domain "brothersinarms.shop" unblacklisted from domain "shop"
 @@||brothersinarms.shop^
 ! Sub-domain "buergerspital.shop" unblacklisted from domain "shop"
