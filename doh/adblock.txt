@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Doh" AdBlock List (Top-N Version)
-! Version: 1798087927
+! Version: 1798175003
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/doh
 !
 ! WhiteList Domains:
@@ -58,7 +58,6 @@
 ||v.qdev.cc^
 ||xenergy.cc^
 ||dns.keweon.center^
-||deep-henchman-excuse.cfd^
 ||dns.chenu.ch^
 ||c.cicitt.ch^
 ||dns.digitale-gesellschaft.ch^
@@ -186,7 +185,6 @@
 ||dns.dns-53.com^
 ||ns1.recursive.dnsbycomodo.com^
 ||ns2.recursive.dnsbycomodo.com^
-||dnsenc.com^
 ||dnsforfamily.com^
 ||doh.asia.dnswarden.com^
 ||dns.dnswarden.com^
@@ -359,7 +357,6 @@
 ||adguard.zachitect.com^
 ||polisitogel.contractors^
 ||mabuktogel.creditcard^
-||atris.cyou^
 ||adguard.dantynes.cyou^
 ||dns.kukal.cz^
 ||odvr.nic.cz^
@@ -380,6 +377,7 @@
 ||fdns1.dismail.de^
 ||fdns2.dismail.de^
 ||dnsforge.de^
+||dns.dnshome.de^
 ||dns.dremaxx.de^
 ||dukun.de^
 ||dns.dyn1.de^
@@ -411,6 +409,7 @@
 ||morbitzer.de^
 ||dns.murgi.de^
 ||dns.nick-slowinski.de^
+||doh.niyawe.de^
 ||dns.peb-schmidt.de^
 ||fuchur.pentament.de^
 ||adguard.pggns.de^
@@ -1169,7 +1168,7 @@
 ||lesuo.top^
 ||dns.lsho.top^
 ||najiakeji.top^
-||xholgm.top^
+||local.sufly.top^
 ||agh.xinfeng16m.top^
 ||doh.funtopia.tv^
 ||emby.rasp.tv^
