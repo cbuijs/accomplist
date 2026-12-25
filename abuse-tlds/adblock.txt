@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1798087664
+! Version: 1798174726
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -1736,6 +1736,8 @@
 @@||firebase.studio^
 ! Sub-domain "flourish.studio" unblacklisted from domain "studio"
 @@||flourish.studio^
+! Sub-domain "imagin.studio" unblacklisted from domain "studio"
+@@||imagin.studio^
 ! Sub-domain "inart.studio" unblacklisted from domain "studio"
 @@||inart.studio^
 ! Sub-domain "starapps.studio" unblacklisted from domain "studio"
@@ -2796,6 +2798,7 @@
 ||*.lat^
 ||*.law^
 ||*.lawyer^
+||*.lds^
 ||*.le^
 ||*.lease^
 ||*.lefrak^
