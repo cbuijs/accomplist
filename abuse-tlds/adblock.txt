@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1798174726
+! Version: 1798261361
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -1183,6 +1183,8 @@
 @@||realbridge.online^
 ! Sub-domain "shueisha.online" unblacklisted from domain "online"
 @@||shueisha.online^
+! Sub-domain "speedwaymanager.online" unblacklisted from domain "online"
+@@||speedwaymanager.online^
 ! Sub-domain "vmwesa.online" unblacklisted from domain "online"
 @@||vmwesa.online^
 ! Sub-domain "volla.online" unblacklisted from domain "online"
@@ -1396,6 +1398,8 @@
 @@||chessvibes.shop^
 ! Sub-domain "cineorder.shop" unblacklisted from domain "shop"
 @@||cineorder.shop^
+! Sub-domain "deportelibres.shop" unblacklisted from domain "shop"
+@@||deportelibres.shop^
 ! Sub-domain "der-marmeladenladen.shop" unblacklisted from domain "shop"
 @@||der-marmeladenladen.shop^
 ! Sub-domain "derweinladen.shop" unblacklisted from domain "shop"
