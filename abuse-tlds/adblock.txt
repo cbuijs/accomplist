@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Accomplist "Tlds" AdBlock List (Top-N Version)
-! Version: 1798779308
+! Version: 1798866552
 ! Homepage: https://github.com/cbuijs/accomplist/tree/master/tlds
 !
 ! WhiteList Domains:
@@ -597,6 +597,8 @@
 @@||justget.fit^
 ! Sub-domain "union.fit" unblacklisted from domain "fit"
 @@||union.fit^
+! Sub-domain "cdn.fitness" unblacklisted from domain "fitness"
+@@||cdn.fitness^
 ! Sub-domain "johnreed.fitness" unblacklisted from domain "fitness"
 @@||johnreed.fitness^
 ! Sub-domain "leaphealth.fitness" unblacklisted from domain "fitness"
@@ -1370,6 +1372,8 @@
 @@||amazon.science^
 ! Sub-domain "canonn.science" unblacklisted from domain "science"
 @@||canonn.science^
+! Sub-domain "experimenta.science" unblacklisted from domain "science"
+@@||experimenta.science^
 ! Sub-domain "hal.science" unblacklisted from domain "science"
 @@||hal.science^
 ! Sub-domain "wander.science" unblacklisted from domain "science"
@@ -2168,6 +2172,8 @@
 @@||e-mail.wtf^
 ! Sub-domain "fx.wtf" unblacklisted from domain "wtf"
 @@||fx.wtf^
+! Sub-domain "goldband.wtf" unblacklisted from domain "wtf"
+@@||goldband.wtf^
 ! Sub-domain "ip.wtf" unblacklisted from domain "wtf"
 @@||ip.wtf^
 ! Sub-domain "jascha.wtf" unblacklisted from domain "wtf"
